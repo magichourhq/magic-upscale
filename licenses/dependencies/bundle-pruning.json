@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "bundle": "dist/MagicUpscale",
+  "application_import_proof": [
+    {
+      "filename": "magic_upscale/__init__.py",
+      "sha256": "3a20f4b9c94b6fa5eb073bf41ddb70a624b5aad6a9b3377291822e8531e89e49",
+      "qt_imports": []
+    },
+    {
+      "filename": "magic_upscale/__main__.py",
+      "sha256": "503ec05a9f9648cf27c7aaef8534b935654b21a745d020b2a2c4bbb0b5780913",
+      "qt_imports": []
+    },
+    {
+      "filename": "magic_upscale/app.py",
+      "sha256": "fb175b70a8a9b7965737f53a829450a853d326c5d22ff132a9bd9a3874752274",
+      "qt_imports": [
+        "from PySide6.QtCore import Qt, QThread, Signal, QTimer, QUrl, QStandardPaths",
+        "from PySide6.QtGui import QImage, QPixmap, QDesktopServices",
+        "from PySide6.QtWidgets import (QApplication, QMainWindow, QWidget, QLabel, QPushButton,\n    QHBoxLayout, QVBoxLayout, QGridLayout, QFileDialog, QComboBox, QListWidget,\n    QListWidgetItem, QProgressBar, QSlider, QSplitter, QDialog, QGraphicsView,\n    QGraphicsScene, QMessageBox, QSpinBox, QSizePolicy)",
+        "from PySide6.QtMultimedia import QMediaPlayer, QAudioOutput"
+      ]
+    },
+    {
+      "filename": "magic_upscale/color.py",
+      "sha256": "d35ed7a00c8b83618a62504a5d85cabaf31ba9822e7e90303183d753b81be3ec",
+      "qt_imports": []
+    },
+    {
+      "filename": "magic_upscale/media.py",
+      "sha256": "c23613d97d21b71e00c3906e591608328478d3f34c70c0b7e5984d8c5f5940a1",
+      "qt_imports": []
+    },
+    {
+      "filename": "magic_upscale/model.py",
+      "sha256": "f89809a14ab8eeaf4e6197361e49b11f26c8599617ad5c887beebb525f1b3fa2",
+      "qt_imports": []
+    }
+  ],
+  "candidate_reverse_edges": [
+    {
+      "filename": "_internal/PySide6/Qt/plugins/imageformats/libqpdf.so",
+      "needed_candidates": [
+        "libQt6Pdf.so.6"
+      ]
+    },
+    {
+      "filename": "_internal/PySide6/Qt/plugins/platforminputcontexts/libqtvirtualkeyboardplugin.so",
+      "needed_candidates": [
+        "libQt6VirtualKeyboard.so.6"
+      ]
+    }
+  ],
+  "removals": [
+    {
+      "filename": "_internal/PySide6/Qt/lib/libQt6Pdf.so.6",
+      "bytes": 5375360,
+      "sha256": "24c4894a4df1c6df9819dca3dd3e4123acd584a19c8aa9df8abd59c906a72de9",
+      "symlink": false,
+      "reason": "Unused PDF image decoding"
+    },
+    {
+      "filename": "_internal/PySide6/Qt/lib/libQt6VirtualKeyboard.so.6",
+      "bytes": 536192,
+      "sha256": "467cd11aa618549533867924c73539b0d1685f32665cfa04f687f8a761b27eb6",
+      "symlink": false,
+      "reason": "Unused desktop virtual keyboard"
+    },
+    {
+      "filename": "_internal/PySide6/Qt/plugins/imageformats/libqpdf.so",
+      "bytes": 67872,
+      "sha256": "75843082f602921238c010b600197d189551598348f0fa908f328135abad4ff4",
+      "symlink": false,
+      "reason": "Unused PDF image decoding"
+    },
+    {
+      "filename": "_internal/PySide6/Qt/plugins/platforminputcontexts/libqtvirtualkeyboardplugin.so",
+      "bytes": 67896,
+      "sha256": "333ae82fa7a8420f4a5d2980fd0d8f4a589b25a9906db9734c18b35a4f7e41d8",
+      "symlink": false,
+      "reason": "Unused desktop virtual keyboard"
+    },
+    {
+      "filename": "_internal/libQt6Pdf.so.6",
+      "bytes": 5375360,
+      "sha256": "24c4894a4df1c6df9819dca3dd3e4123acd584a19c8aa9df8abd59c906a72de9",
+      "symlink": true,
+      "reason": "Unused PDF image decoding"
+    },
+    {
+      "filename": "_internal/libQt6VirtualKeyboard.so.6",
+      "bytes": 536192,
+      "sha256": "467cd11aa618549533867924c73539b0d1685f32665cfa04f687f8a761b27eb6",
+      "symlink": true,
+      "reason": "Unused desktop virtual keyboard"
+    }
+  ],
+  "protected_files": [
+    {
+      "filename": "_internal/PySide6/Qt/lib/libQt6Core.so.6",
+      "sha256": "7889ff9ddb5e7c634763b5fc9120ebf800d9376c79881a5f86a106eeb11faf1e"
+    },
+    {
+      "filename": "_internal/PySide6/Qt/lib/libQt6Gui.so.6",
+      "sha256": "bb9c9ecdefe5ff245bded2c93799dd7c3bc5cbc4cbe24ec7cbc41294d1f9c319"
+    },
+    {
+      "filename": "_internal/PySide6/Qt/lib/libQt6Multimedia.so.6",
+      "sha256": "d57491db3031d0c3d5a7d3ef45add3c42016b1d782a78eae56b5bbbf9c605a45"
+    },
+    {
+      "filename": "_internal/PySide6/Qt/lib/libQt6MultimediaWidgets.so.6",
+      "sha256": "1675a232d10f9b990355f66300ae86a07c3114f99d6047ebc5ac803cbdd7f971"
+    },
+    {
+      "filename": "_internal/PySide6/Qt/lib/libQt6Widgets.so.6",
+      "sha256": "22a30dadd1c47651adfae18329416e55c7bc1143f324ca161799e005c3e6d158"
+    },
+    {
+      "filename": "_internal/PySide6/Qt/plugins/platforms/libqeglfs.so",
+      "sha256": "0ebbc61e498c2e2717761ff6c57ca82ed5e2538e5f41ade5ecc4f44e936da118"
+    },
+    {
+      "filename": "_internal/PySide6/Qt/plugins/platforms/libqlinuxfb.so",
+      "sha256": "61fc950a982f2b08985de5fd4bb8759cdb058e37555913ca04694bfbbb5ecd40"
+    },
+    {
+      "filename": "_internal/PySide6/Qt/plugins/platforms/libqminimal.so",
+      "sha256": "15c6f77d279bbc15b51b0a98bb19d63df962bcfed9b3b4e1362ae947326cca06"
+    },
+    {
+      "filename": "_internal/PySide6/Qt/plugins/platforms/libqminimalegl.so",
+      "sha256": "4d0f31ff28c724c3e3dfc1329c7615638f57647dde5a8c53f1ca7a231ca410ae"
+    },
+    {
+      "filename": "_internal/PySide6/Qt/plugins/platforms/libqoffscreen.so",
+      "sha256": "ee555ad6d315f4d02cb6ebe7a764ed9d9aff21df617a6b3d24436a29aef51d16"
+    },
+    {
+      "filename": "_internal/PySide6/Qt/plugins/platforms/libqvkkhrdisplay.so",
+      "sha256": "8d1c9593c2dec341729856d5fd43d38e041b4f7c221dfefaf6f565c7097bc68a"
+    },
+    {
+      "filename": "_internal/PySide6/Qt/plugins/platforms/libqvnc.so",
+      "sha256": "bd40955756d8820d2c1492e589a1d3508d981c591ba2cc0d8495be57249c5396"
+    },
+    {
+      "filename": "_internal/PySide6/Qt/plugins/platforms/libqwayland.so",
+      "sha256": "b5505d35fcf158d6b19936e29db24c81535c6d714d928a770417efb153513409"
+    },
+    {
+      "filename": "_internal/PySide6/Qt/plugins/platforms/libqxcb.so",
+      "sha256": "988ac913574e575cd855506bf48ce7381b72f1fb0f8de915512633ae30f0810b"
+    },
+    {
+      "filename": "_internal/libQt6Core.so.6",
+      "sha256": "7889ff9ddb5e7c634763b5fc9120ebf800d9376c79881a5f86a106eeb11faf1e"
+    },
+    {
+      "filename": "_internal/libQt6Gui.so.6",
+      "sha256": "bb9c9ecdefe5ff245bded2c93799dd7c3bc5cbc4cbe24ec7cbc41294d1f9c319"
+    },
+    {
+      "filename": "_internal/libQt6Multimedia.so.6",
+      "sha256": "d57491db3031d0c3d5a7d3ef45add3c42016b1d782a78eae56b5bbbf9c605a45"
+    },
+    {
+      "filename": "_internal/libQt6MultimediaWidgets.so.6",
+      "sha256": "1675a232d10f9b990355f66300ae86a07c3114f99d6047ebc5ac803cbdd7f971"
+    },
+    {
+      "filename": "_internal/libQt6Widgets.so.6",
+      "sha256": "22a30dadd1c47651adfae18329416e55c7bc1143f324ca161799e005c3e6d158"
+    },
+    {
+      "filename": "_internal/licenses/dependencies/native-source-notices/qtbase/src/plugins/platforms/cocoa/LICENSE.COCOA.txt",
+      "sha256": "e9e5b9f66d21c0e88a4179525ab39cd8d7eac9af78a8404f322c32b0874783d5"
+    }
+  ],
+  "scope": "Desktop local-video workflow imports QtCore, QtGui, QtWidgets and QtMultimedia. PDF image decoding and an on-screen virtual keyboard are outside this workflow.",
+  "status": "applied_verified"
+}

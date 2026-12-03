@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "magic-upscale"
+version = "0.1.0"
+description = "Offline desktop video restoration and upscaling by Magic Hour"
+requires-python = ">=3.11,<3.14"
+license = "GPL-3.0-or-later"
+dependencies = [
+  "PySide6==6.10.1", "av==16.0.1", "onnxruntime==1.23.2",
+  "numpy==2.2.6", "Pillow==12.0.0",
+]
+
+[project.scripts]
+magic-upscale = "magic_upscale.__main__:main"
+
+[tool.setuptools]
+packages = ["magic_upscale"]
+
+[tool.setuptools.data-files]
+"share/magic-upscale/models" = ["models/manifest.json", "models/SHA256SUMS", "models/*.onnx", "models/*.data"]
+"share/magic-upscale/models/nomos-2x" = ["models/nomos-2x/*"]
+"share/magic-upscale/models/nomos-4x" = ["models/nomos-4x/*"]
+"share/magic-upscale/licenses" = ["licenses/model-*"]
+"share/magic-upscale" = ["LICENSE", "LICENSE-MANIFEST.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

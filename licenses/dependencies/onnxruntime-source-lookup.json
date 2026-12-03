@@ -1,0 +1,19 @@
+{
+  "catalog_response": {
+    "bytes": 1392,
+    "filename": "licenses/dependencies/onnxruntime-source-catalog.json",
+    "sha256": "401dbf1f49b238982598c9a4967efe24ae319944181efbb3cb152620cd8f9a55"
+  },
+  "checked_utc": "2026-12-02T09:13:25.537208+00:00",
+  "installed_build": "a83fc4d58c",
+  "installed_version": "1.23.2",
+  "official_catalog_url": "https://opensource.microsoft.com/3pc/downloads?page=0&size=100&q=ONNX%20Runtime",
+  "official_source_endpoints_returning_404": [
+    "https://api.github.com/repos/microsoft/onnxruntime/commits/a83fc4d58c",
+    "https://raw.githubusercontent.com/microsoft/onnxruntime/v1.23.2/cmake/deps.txt",
+    "https://codeload.github.com/microsoft/onnxruntime/tar.gz/a83fc4d58c"
+  ],
+  "result": "Catalog contains legacy ONNX Runtime 0.4.0/Preview sources only; no matching 1.23.2 Eigen source recovered. Do not substitute a nearby version.",
+  "schema_version": 1,
+  "source_offer_scope": "Original Microsoft notices retain Microsoft's source offer; this delivery does not create its own offer and no paid request was made."
+}

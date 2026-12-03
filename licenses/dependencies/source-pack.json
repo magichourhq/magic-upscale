@@ -1,0 +1,2448 @@
+{
+  "pyav_source_commit": "7687256d87f22f78cb75bb4aba94dc6e504c9983",
+  "pyav_vendor_commit": "fab22bcb12748a05f86683ac632fdb96994d970e",
+  "qt_checksum_error": null,
+  "recipes": [
+    {
+      "bytes": 17019,
+      "filename": "licenses/dependencies/upstream-build-recipes/pyav-ffmpeg-scripts-build-ffmpeg.py",
+      "sha256": "ff4331e77f841b84b2f0369a6cd4dd8112b4b076b1ab8675027641e98605548a",
+      "url": "https://raw.githubusercontent.com/PyAV-Org/pyav-ffmpeg/fab22bcb12748a05f86683ac632fdb96994d970e/scripts/build-ffmpeg.py"
+    },
+    {
+      "bytes": 16724,
+      "filename": "licenses/dependencies/upstream-build-recipes/pyav-ffmpeg-scripts-cibuildpkg.py",
+      "sha256": "496b016eb0051fcaa50cc3203b49fda573c99233a0c106256837796e9f288f00",
+      "url": "https://raw.githubusercontent.com/PyAV-Org/pyav-ffmpeg/fab22bcb12748a05f86683ac632fdb96994d970e/scripts/cibuildpkg.py"
+    },
+    {
+      "bytes": 918,
+      "filename": "licenses/dependencies/upstream-build-recipes/pyav-ffmpeg-README.rst",
+      "sha256": "30a0d3b4805e74fe0a7d81e062051b229ab4756f1a66afb119b75db8d6ca0d73",
+      "url": "https://raw.githubusercontent.com/PyAV-Org/pyav-ffmpeg/fab22bcb12748a05f86683ac632fdb96994d970e/README.rst"
+    },
+    {
+      "bytes": 429,
+      "filename": "licenses/dependencies/upstream-build-recipes/pyav-ffmpeg-patches-ffmpeg.patch",
+      "sha256": "9bfb4d74143f49e6beac8b49f4f0125cdd79498b4d8a34dbf77aff8e10cbd732",
+      "url": "https://raw.githubusercontent.com/PyAV-Org/pyav-ffmpeg/fab22bcb12748a05f86683ac632fdb96994d970e/patches/ffmpeg.patch"
+    },
+    {
+      "bytes": 443,
+      "filename": "licenses/dependencies/upstream-build-recipes/pyav-ffmpeg-patches-gmp.patch",
+      "sha256": "3579525699e63e4f4e69faa172c8354b56b3818bcec07a544dac01987b9f9d73",
+      "url": "https://raw.githubusercontent.com/PyAV-Org/pyav-ffmpeg/fab22bcb12748a05f86683ac632fdb96994d970e/patches/gmp.patch"
+    },
+    {
+      "bytes": 840,
+      "filename": "licenses/dependencies/upstream-build-recipes/pyav-ffmpeg-patches-lame.patch",
+      "sha256": "ee8d875bf34e7d443c2c39fb94580bb7de74603eed5611fc8a57fe8c31c1c22b",
+      "url": "https://raw.githubusercontent.com/PyAV-Org/pyav-ffmpeg/fab22bcb12748a05f86683ac632fdb96994d970e/patches/lame.patch"
+    },
+    {
+      "bytes": 818,
+      "filename": "licenses/dependencies/upstream-build-recipes/pyav-ffmpeg-patches-twolame.patch",
+      "sha256": "ad0bf19387e842ce6070a7a812a80237b16591441f6b822909722d3870a01c88",
+      "url": "https://raw.githubusercontent.com/PyAV-Org/pyav-ffmpeg/fab22bcb12748a05f86683ac632fdb96994d970e/patches/twolame.patch"
+    },
+    {
+      "bytes": 1040,
+      "filename": "licenses/dependencies/upstream-build-recipes/pyav-ffmpeg-patches-vorbis.patch",
+      "sha256": "e0a5036c9894440ba8d1138dbd9aacb0b600ff0403979779c525f53c1d858dd3",
+      "url": "https://raw.githubusercontent.com/PyAV-Org/pyav-ffmpeg/fab22bcb12748a05f86683ac632fdb96994d970e/patches/vorbis.patch"
+    },
+    {
+      "bytes": 5461,
+      "filename": "licenses/dependencies/upstream-build-recipes/pyav-ffmpeg-patches-vpx.patch",
+      "sha256": "f36663e2151864cb9db4177129d8a495b9be625909e5f341e473235c38d7199c",
+      "url": "https://raw.githubusercontent.com/PyAV-Org/pyav-ffmpeg/fab22bcb12748a05f86683ac632fdb96994d970e/patches/vpx.patch"
+    },
+    {
+      "bytes": 7291,
+      "filename": "licenses/dependencies/upstream-build-recipes/numpy-2.2.6-pyproject.toml",
+      "sha256": "bfe4ab19bba56d88acbb421f9a827b3adedc01e0fa74fcda66314e1828a9bab5",
+      "url": "https://raw.githubusercontent.com/numpy/numpy/2b686f659642080e2fc708719385de6e8be0955f/pyproject.toml"
+    },
+    {
+      "bytes": 2670,
+      "filename": "licenses/dependencies/upstream-build-recipes/numpy-2.2.6-cibw_before_build.sh",
+      "sha256": "be6843283804a34e1b7fcaf4d99a060c757e823cc856a927d566f18bd3a02baa",
+      "url": "https://raw.githubusercontent.com/numpy/numpy/2b686f659642080e2fc708719385de6e8be0955f/tools/wheels/cibw_before_build.sh"
+    },
+    {
+      "bytes": 116,
+      "filename": "licenses/dependencies/upstream-build-recipes/numpy-2.2.6-ci_requirements.txt",
+      "sha256": "ca82eb73bf2ec9bfa33db0d0e7512962b6721dbe9875589fbfd620ec0281bd54",
+      "url": "https://raw.githubusercontent.com/numpy/numpy/2b686f659642080e2fc708719385de6e8be0955f/requirements/ci_requirements.txt"
+    },
+    {
+      "bytes": 19644,
+      "filename": "licenses/dependencies/upstream-build-recipes/qt-pinned-arm64-packaging-config.yaml",
+      "sha256": "8e40d340287403673808f72e46391f88b14390d2c9817adcce0962dfd6d5f55e",
+      "url": "https://raw.githubusercontent.com/qt/qt5/56657e036f579ae0b858ae8c9659a0f7b7a53407/coin/platform_configs/cmake_platforms.yaml"
+    },
+    {
+      "bytes": 102,
+      "filename": "licenses/dependencies/upstream-build-recipes/qtbase-everywhere-src-6.10.1.tar.xz.sha256",
+      "sha256": "5b971e3028989cd353a59a2ff6647ed8ef027e806aa91d389b6742bef2189661",
+      "url": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtbase-everywhere-src-6.10.1.tar.xz.sha256"
+    },
+    {
+      "bytes": 108,
+      "filename": "licenses/dependencies/upstream-build-recipes/qtmultimedia-everywhere-src-6.10.1.tar.xz.sha256",
+      "sha256": "b40d2a77c3c061f901764952ca53f46deb830d8ef9a927b5077479266385169c",
+      "url": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtmultimedia-everywhere-src-6.10.1.tar.xz.sha256"
+    },
+    {
+      "bytes": 109,
+      "filename": "licenses/dependencies/upstream-build-recipes/qtdeclarative-everywhere-src-6.10.1.tar.xz.sha256",
+      "sha256": "c9d0d79e5d1fea142941bc2914040f9c15a3931eb3fde10ba51d7ab97daad530",
+      "url": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtdeclarative-everywhere-src-6.10.1.tar.xz.sha256"
+    },
+    {
+      "bytes": 101,
+      "filename": "licenses/dependencies/upstream-build-recipes/qtsvg-everywhere-src-6.10.1.tar.xz.sha256",
+      "sha256": "3b92ff1b0fa56e5d0e39af1f947ecf31a5f021c230e71b69825da03dd797edb9",
+      "url": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtsvg-everywhere-src-6.10.1.tar.xz.sha256"
+    },
+    {
+      "bytes": 109,
+      "filename": "licenses/dependencies/upstream-build-recipes/qtshadertools-everywhere-src-6.10.1.tar.xz.sha256",
+      "sha256": "cbee673fa43a8bfd591d86c37eb7bf3b5a60a7a51f972ddc9e74ad081018549a",
+      "url": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtshadertools-everywhere-src-6.10.1.tar.xz.sha256"
+    },
+    {
+      "bytes": 110,
+      "filename": "licenses/dependencies/upstream-build-recipes/qtimageformats-everywhere-src-6.10.1.tar.xz.sha256",
+      "sha256": "3c5292496c26563addea2c0ad6a399348722ffdf5b11dfe06f058825e1650079",
+      "url": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtimageformats-everywhere-src-6.10.1.tar.xz.sha256"
+    },
+    {
+      "bytes": 105,
+      "filename": "licenses/dependencies/upstream-build-recipes/qtwayland-everywhere-src-6.10.1.tar.xz.sha256",
+      "sha256": "58f1c636148ec6572400c2e3a0455ace07b67cc7b50d5400f64896e948902c8a",
+      "url": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtwayland-everywhere-src-6.10.1.tar.xz.sha256"
+    },
+    {
+      "bytes": 11358,
+      "filename": "licenses/dependencies/upstream-build-recipes/flatbuffers-25.12.19-LICENSE.txt",
+      "role": "Missing wheel notice recovered from exact upstream version",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "url": "https://raw.githubusercontent.com/google/flatbuffers/v25.12.19/LICENSE"
+    }
+  ],
+  "schema_version": 1,
+  "source_root": "../delivery/sources",
+  "sources": [
+    {
+      "bytes": 1115517,
+      "component": "alsa-lib",
+      "filename": "../delivery/sources/alsa-lib-1.2.14.tar.bz2",
+      "notices": [
+        {
+          "archive_member": "alsa-lib-1.2.14/aserver/COPYING",
+          "bytes": 18010,
+          "filename": "licenses/dependencies/native-source-notices/alsa-lib/aserver/COPYING",
+          "sha256": "bfe16cf823bcff261fc6a062c07ee96660e3c39678f42f39a788a68dbc234ced"
+        },
+        {
+          "archive_member": "alsa-lib-1.2.14/COPYING",
+          "bytes": 26440,
+          "filename": "licenses/dependencies/native-source-notices/alsa-lib/COPYING",
+          "sha256": "32434afcc8666ba060e111d715bfdb6c2d5dd8a35fa4d3ab8ad67d8f850d2f2b"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "be9c88a0b3604367dd74167a2b754a35e142f670292ae47a2fdef27a2ee97a32",
+      "status": "retained_verified",
+      "url": "https://www.alsa-project.org/files/pub/lib/alsa-lib-1.2.14.tar.bz2"
+    },
+    {
+      "bytes": 83385,
+      "component": "nv-codec-headers",
+      "filename": "../delivery/sources/n13.0.19.0.tar.gz",
+      "notices": [],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "86d15d1a7c0ac73a0eafdfc57bebfeba7da8264595bf531cf4d8db1c22940116",
+      "status": "retained_verified",
+      "url": "https://github.com/FFmpeg/nv-codec-headers/archive/refs/tags/n13.0.19.0.tar.gz"
+    },
+    {
+      "bytes": 11384428,
+      "component": "ffmpeg",
+      "filename": "../delivery/sources/ffmpeg-8.0.tar.xz",
+      "notices": [
+        {
+          "archive_member": "ffmpeg-8.0/COPYING.LGPLv2.1",
+          "bytes": 26517,
+          "filename": "licenses/dependencies/native-source-notices/ffmpeg/COPYING.LGPLv2.1",
+          "sha256": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30"
+        },
+        {
+          "archive_member": "ffmpeg-8.0/COPYING.GPLv2",
+          "bytes": 18092,
+          "filename": "licenses/dependencies/native-source-notices/ffmpeg/COPYING.GPLv2",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "archive_member": "ffmpeg-8.0/COPYING.LGPLv3",
+          "bytes": 7651,
+          "filename": "licenses/dependencies/native-source-notices/ffmpeg/COPYING.LGPLv3",
+          "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+        },
+        {
+          "archive_member": "ffmpeg-8.0/COPYING.GPLv3",
+          "bytes": 35147,
+          "filename": "licenses/dependencies/native-source-notices/ffmpeg/COPYING.GPLv3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "archive_member": "ffmpeg-8.0/LICENSE.md",
+          "bytes": 4346,
+          "filename": "licenses/dependencies/native-source-notices/ffmpeg/LICENSE.md",
+          "sha256": "2e1d16c72fd74e12063776371da757322f8b77589386532f4fd8634bde7de1af"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "b2751fccb6cc4c77708113cd78b561059b6fa904b24162fa0be2d60273d27b8e",
+      "status": "retained_verified",
+      "url": "https://ffmpeg.org/releases/ffmpeg-8.0.tar.xz"
+    },
+    {
+      "bytes": 2094196,
+      "component": "gmp",
+      "filename": "../delivery/sources/gmp-6.3.0.tar.xz",
+      "notices": [
+        {
+          "archive_member": "gmp-6.3.0/COPYING",
+          "bytes": 35147,
+          "filename": "licenses/dependencies/native-source-notices/gmp/COPYING",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "archive_member": "gmp-6.3.0/COPYING.LESSERv3",
+          "bytes": 7639,
+          "filename": "licenses/dependencies/native-source-notices/gmp/COPYING.LESSERv3",
+          "sha256": "a853c2ffec17057872340eee242ae4d96cbf2b520ae27d903e1b2fef1a5f9d1c"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "a3c2b80201b89e68616f4ad30bc66aee4927c3ce50e33929ca819d5c43538898",
+      "status": "retained_verified",
+      "url": "https://ftp.gnu.org/gnu/gmp/gmp-6.3.0.tar.xz"
+    },
+    {
+      "bytes": 4988009,
+      "component": "unistring",
+      "filename": "../delivery/sources/libunistring-1.3.tar.gz",
+      "notices": [
+        {
+          "archive_member": "libunistring-1.3/COPYING.LIB",
+          "bytes": 7639,
+          "filename": "licenses/dependencies/native-source-notices/unistring/COPYING.LIB",
+          "sha256": "a853c2ffec17057872340eee242ae4d96cbf2b520ae27d903e1b2fef1a5f9d1c"
+        },
+        {
+          "archive_member": "libunistring-1.3/COPYING",
+          "bytes": 35147,
+          "filename": "licenses/dependencies/native-source-notices/unistring/COPYING",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "8ea8ccf86c09dd801c8cac19878e804e54f707cf69884371130d20bde68386b7",
+      "status": "retained_verified",
+      "url": "https://ftp.gnu.org/gnu/libunistring/libunistring-1.3.tar.gz"
+    },
+    {
+      "bytes": 2643267,
+      "component": "nettle",
+      "filename": "../delivery/sources/nettle-3.10.1.tar.gz",
+      "notices": [
+        {
+          "archive_member": "nettle-3.10.1/COPYING.LESSERv3",
+          "bytes": 7639,
+          "filename": "licenses/dependencies/native-source-notices/nettle/COPYING.LESSERv3",
+          "sha256": "a853c2ffec17057872340eee242ae4d96cbf2b520ae27d903e1b2fef1a5f9d1c"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "b0fcdd7fc0cdea6e80dcf1dd85ba794af0d5b4a57e26397eee3bc193272d9132",
+      "status": "retained_verified",
+      "url": "https://ftp.gnu.org/gnu/nettle/nettle-3.10.1.tar.gz"
+    },
+    {
+      "bytes": 6847364,
+      "component": "gnutls",
+      "filename": "../delivery/sources/gnutls-3.8.9.tar.xz",
+      "notices": [
+        {
+          "archive_member": "gnutls-3.8.9/COPYING",
+          "bytes": 35149,
+          "filename": "licenses/dependencies/native-source-notices/gnutls/COPYING",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        },
+        {
+          "archive_member": "gnutls-3.8.9/COPYING.LESSERv2",
+          "bytes": 26419,
+          "filename": "licenses/dependencies/native-source-notices/gnutls/COPYING.LESSERv2",
+          "sha256": "20e50fe7aae3e56378ebf0417d9de904f55a0e61e4df315333e632a4d3555d95"
+        },
+        {
+          "archive_member": "gnutls-3.8.9/doc/examples/tlsproxy/LICENSE",
+          "bytes": 1090,
+          "filename": "licenses/dependencies/native-source-notices/gnutls/doc/examples/tlsproxy/LICENSE",
+          "sha256": "b42dbe48110754b99f026ad30e69b1069f826fb07e7c616b526bd1090952fb1b"
+        },
+        {
+          "archive_member": "gnutls-3.8.9/lib/accelerated/x86/license.txt",
+          "bytes": 2463,
+          "filename": "licenses/dependencies/native-source-notices/gnutls/lib/accelerated/x86/license.txt",
+          "sha256": "0c35a52bcfa4da2f0df4a1282a6034e211c976b8b6d43691a639eef9c8aebf7e"
+        },
+        {
+          "archive_member": "gnutls-3.8.9/lib/inih/LICENSE.txt",
+          "bytes": 1510,
+          "filename": "licenses/dependencies/native-source-notices/gnutls/lib/inih/LICENSE.txt",
+          "sha256": "9ae3b39e83e9158e44b67733baa3bb2d84e80efdcfb14a5820210a42c7abdf7f"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "69e113d802d1670c4d5ac1b99040b1f2d5c7c05daec5003813c049b5184820ed",
+      "status": "retained_verified",
+      "url": "https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.9.tar.xz"
+    },
+    {
+      "bytes": 5478757,
+      "component": "aom",
+      "filename": "../delivery/sources/libaom-3.11.0.tar.gz",
+      "notices": [
+        {
+          "archive_member": "libaom-3.11.0/LICENSE",
+          "bytes": 1316,
+          "filename": "licenses/dependencies/native-source-notices/aom/LICENSE",
+          "sha256": "4764a286d8b2faeaf42f4418e7d7a28d58fc8fd4d00a3d0a7f44b0a4099de7f2"
+        },
+        {
+          "archive_member": "libaom-3.11.0/third_party/SVT-AV1/LICENSE.md",
+          "bytes": 1709,
+          "filename": "licenses/dependencies/native-source-notices/aom/third_party/SVT-AV1/LICENSE.md",
+          "sha256": "0acc2fcb27472bdc9aaf8b71f37055bbdac4f54671b7d922f241bd7fcd0dd3e6"
+        },
+        {
+          "archive_member": "libaom-3.11.0/third_party/fastfeat/LICENSE",
+          "bytes": 1506,
+          "filename": "licenses/dependencies/native-source-notices/aom/third_party/fastfeat/LICENSE",
+          "sha256": "043dcfd059386f9facd376351b2bd79325778744aa442177390cdfcca54babed"
+        },
+        {
+          "archive_member": "libaom-3.11.0/third_party/googletest/src/LICENSE",
+          "bytes": 1475,
+          "filename": "licenses/dependencies/native-source-notices/aom/third_party/googletest/src/LICENSE",
+          "sha256": "9702de7e4117a8e2b20dafab11ffda58c198aede066406496bef670d40a22138"
+        },
+        {
+          "archive_member": "libaom-3.11.0/third_party/libwebm/LICENSE.TXT",
+          "bytes": 1496,
+          "filename": "licenses/dependencies/native-source-notices/aom/third_party/libwebm/LICENSE.TXT",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        },
+        {
+          "archive_member": "libaom-3.11.0/third_party/libyuv/LICENSE",
+          "bytes": 1506,
+          "filename": "licenses/dependencies/native-source-notices/aom/third_party/libyuv/LICENSE",
+          "sha256": "2b2cc1180c7e6988328ad2033b04b80117419db9c4c584918bbb3cfec7e9364f"
+        },
+        {
+          "archive_member": "libaom-3.11.0/third_party/vector/LICENSE",
+          "bytes": 1084,
+          "filename": "licenses/dependencies/native-source-notices/aom/third_party/vector/LICENSE",
+          "sha256": "ff6c857ce2708e87701323078aef115c1872a1f80a9649f86dc899b48083bc60"
+        },
+        {
+          "archive_member": "libaom-3.11.0/third_party/x86inc/LICENSE",
+          "bytes": 936,
+          "filename": "licenses/dependencies/native-source-notices/aom/third_party/x86inc/LICENSE",
+          "sha256": "719d8fa235f2068e0ae6d6a7dceb0a7720d7840f0f0ebed29957989e6ded3cd8"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "cf7d103d2798e512aca9c6e7353d7ebf8967ee96fffe9946e015bb9947903e3e",
+      "status": "retained_verified",
+      "url": "https://storage.googleapis.com/aom-releases/libaom-3.11.0.tar.gz"
+    },
+    {
+      "bytes": 1214503,
+      "component": "dav1d",
+      "filename": "../delivery/sources/dav1d-1.5.1.tar.bz2",
+      "notices": [
+        {
+          "archive_member": "dav1d-1.5.1/COPYING",
+          "bytes": 1317,
+          "filename": "licenses/dependencies/native-source-notices/dav1d/COPYING",
+          "sha256": "b327887de263238deaa80c34cdd2ff3e0ba1d35db585ce14a37ce3e74ee389e9"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "4eddffd108f098e307b93c9da57b6125224dc5877b1b3d157b31be6ae8f1f093",
+      "status": "retained_verified",
+      "url": "https://code.videolan.org/videolan/dav1d/-/archive/1.5.1/dav1d-1.5.1.tar.bz2"
+    },
+    {
+      "bytes": 10203101,
+      "component": "libsvtav1",
+      "filename": "../delivery/sources/SVT-AV1-v3.1.0.tar.bz2",
+      "notices": [
+        {
+          "archive_member": "SVT-AV1-v3.1.0/LICENSE-BSD2.md",
+          "bytes": 1316,
+          "filename": "licenses/dependencies/native-source-notices/libsvtav1/LICENSE-BSD2.md",
+          "sha256": "c582fcbeb9cf972a60d298bfaf41dc5adff2dd14208946edcb9bb56a281e8438"
+        },
+        {
+          "archive_member": "SVT-AV1-v3.1.0/LICENSE.md",
+          "bytes": 1709,
+          "filename": "licenses/dependencies/native-source-notices/libsvtav1/LICENSE.md",
+          "sha256": "0acc2fcb27472bdc9aaf8b71f37055bbdac4f54671b7d922f241bd7fcd0dd3e6"
+        },
+        {
+          "archive_member": "SVT-AV1-v3.1.0/third_party/fastfeat/LICENSE",
+          "bytes": 1506,
+          "filename": "licenses/dependencies/native-source-notices/libsvtav1/third_party/fastfeat/LICENSE",
+          "sha256": "043dcfd059386f9facd376351b2bd79325778744aa442177390cdfcca54babed"
+        },
+        {
+          "archive_member": "SVT-AV1-v3.1.0/third_party/safestringlib/LICENSE",
+          "bytes": 2247,
+          "filename": "licenses/dependencies/native-source-notices/libsvtav1/third_party/safestringlib/LICENSE",
+          "sha256": "c0f99a208799ca20c9ccf31a30533d49334eb458dca5a3d14f9afe3e884e5d7d"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "8231b63ea6c50bae46a019908786ebfa2696e5743487270538f3c25fddfa215a",
+      "status": "retained_verified",
+      "url": "https://gitlab.com/AOMediaCodec/SVT-AV1/-/archive/v3.1.0/SVT-AV1-v3.1.0.tar.bz2"
+    },
+    {
+      "bytes": 1524133,
+      "component": "lame",
+      "filename": "../delivery/sources/lame_3.100.orig.tar.gz",
+      "notices": [
+        {
+          "archive_member": "lame-3.100/COPYING",
+          "bytes": 25284,
+          "filename": "licenses/dependencies/native-source-notices/lame/COPYING",
+          "sha256": "bfe4a52dc4645385f356a8e83cc54216a293e3b6f1cb4f79f5fc0277abf937fd"
+        },
+        {
+          "archive_member": "lame-3.100/LICENSE",
+          "bytes": 487,
+          "filename": "licenses/dependencies/native-source-notices/lame/LICENSE",
+          "sha256": "7a40cbd8818c57e5285e83c772a459a996d1662c824a879836b97b473c07cae4"
+        },
+        {
+          "archive_member": "lame-3.100/debian/copyright",
+          "bytes": 2303,
+          "filename": "licenses/dependencies/native-source-notices/lame/debian/copyright",
+          "sha256": "1f27f9f698183275bd615c1140b7bf6e498750e9280597c6eb39790e54ae809b"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "ddfe36cab873794038ae2c1210557ad34857a4b6bdc515785d1da9e175b1da1e",
+      "status": "retained_verified",
+      "url": "http://deb.debian.org/debian/pool/main/l/lame/lame_3.100.orig.tar.gz"
+    },
+    {
+      "bytes": 593071,
+      "component": "ogg",
+      "filename": "../delivery/sources/libogg-1.3.5.tar.gz",
+      "notices": [
+        {
+          "archive_member": "libogg-1.3.5/COPYING",
+          "bytes": 1466,
+          "filename": "licenses/dependencies/native-source-notices/ogg/COPYING",
+          "sha256": "d2ab5758336489da61c12cc5bb757da5339c4ae9001f9bb0562b4370249af814"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "0eb4b4b9420a0f51db142ba3f9c64b333f826532dc0f48c6410ae51f4799b664",
+      "status": "retained_verified",
+      "url": "http://downloads.xiph.org/releases/ogg/libogg-1.3.5.tar.gz"
+    },
+    {
+      "bytes": 7839412,
+      "component": "opus",
+      "filename": "../delivery/sources/opus-1.5.2.tar.gz",
+      "notices": [
+        {
+          "archive_member": "opus-1.5.2/COPYING",
+          "bytes": 1945,
+          "filename": "licenses/dependencies/native-source-notices/opus/COPYING",
+          "sha256": "01e1167d54a096d123cf6dfbbeb19587278845c6481d2d66d545669846079551"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "65c1d2f78b9f2fb20082c38cbe47c951ad5839345876e46941612ee87f9a7ce1",
+      "status": "retained_verified",
+      "url": "https://github.com/xiph/opus/releases/download/v1.5.2/opus-1.5.2.tar.gz"
+    },
+    {
+      "bytes": 1043278,
+      "component": "speex",
+      "filename": "../delivery/sources/speex-1.2.1.tar.gz",
+      "notices": [
+        {
+          "archive_member": "speex-1.2.1/COPYING",
+          "bytes": 1773,
+          "filename": "licenses/dependencies/native-source-notices/speex/COPYING",
+          "sha256": "2654a4264b2bfe298dedc508748d140111840c315cc8eb646a3a68c13fa75b01"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "4b44d4f2b38a370a2d98a78329fefc56a0cf93d1c1be70029217baae6628feea",
+      "status": "retained_verified",
+      "url": "http://downloads.xiph.org/releases/speex/speex-1.2.1.tar.gz"
+    },
+    {
+      "bytes": 890908,
+      "component": "twolame",
+      "filename": "../delivery/sources/twolame_0.4.0.orig.tar.gz",
+      "notices": [
+        {
+          "archive_member": "twolame-0.4.0/COPYING",
+          "bytes": 26428,
+          "filename": "licenses/dependencies/native-source-notices/twolame/COPYING",
+          "sha256": "257a842724705950b07da76ce0e22ffa80ec77b3e9dfc6702522ac342409da0f"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "cc35424f6019a88c6f52570b63e1baf50f62963a3eac52a03a800bb070d7c87d",
+      "status": "retained_verified",
+      "url": "http://deb.debian.org/debian/pool/main/t/twolame/twolame_0.4.0.orig.tar.gz"
+    },
+    {
+      "bytes": 1203792,
+      "component": "vorbis",
+      "filename": "../delivery/sources/libvorbis-1.3.7.tar.xz",
+      "notices": [
+        {
+          "archive_member": "libvorbis-1.3.7/COPYING",
+          "bytes": 1470,
+          "filename": "licenses/dependencies/native-source-notices/vorbis/COPYING",
+          "sha256": "ec1815db59fcd302846df949d7424876cb2e2dc5ed1606c5fb0b36787b1cf43a"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "b33cc4934322bcbf6efcbacf49e3ca01aadbea4114ec9589d1b1e9d20f72954b",
+      "status": "retained_verified",
+      "url": "https://ftp.osuosl.org/pub/xiph/releases/vorbis/libvorbis-1.3.7.tar.xz"
+    },
+    {
+      "bytes": 5630041,
+      "component": "vpx",
+      "filename": "../delivery/sources/vpx-1.15.1.tar.gz",
+      "notices": [
+        {
+          "archive_member": "libvpx-1.15.1/LICENSE",
+          "bytes": 1537,
+          "filename": "licenses/dependencies/native-source-notices/vpx/LICENSE",
+          "sha256": "8267348d5af1262c11d1a08de2f5afc77457755f1ac658627dd9acf71011d615"
+        },
+        {
+          "archive_member": "libvpx-1.15.1/third_party/googletest/src/LICENSE",
+          "bytes": 1475,
+          "filename": "licenses/dependencies/native-source-notices/vpx/third_party/googletest/src/LICENSE",
+          "sha256": "9702de7e4117a8e2b20dafab11ffda58c198aede066406496bef670d40a22138"
+        },
+        {
+          "archive_member": "libvpx-1.15.1/third_party/libwebm/LICENSE.TXT",
+          "bytes": 1496,
+          "filename": "licenses/dependencies/native-source-notices/vpx/third_party/libwebm/LICENSE.TXT",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        },
+        {
+          "archive_member": "libvpx-1.15.1/third_party/libyuv/LICENSE",
+          "bytes": 1506,
+          "filename": "licenses/dependencies/native-source-notices/vpx/third_party/libyuv/LICENSE",
+          "sha256": "2b2cc1180c7e6988328ad2033b04b80117419db9c4c584918bbb3cfec7e9364f"
+        },
+        {
+          "archive_member": "libvpx-1.15.1/third_party/x86inc/LICENSE",
+          "bytes": 936,
+          "filename": "licenses/dependencies/native-source-notices/vpx/third_party/x86inc/LICENSE",
+          "sha256": "719d8fa235f2068e0ae6d6a7dceb0a7720d7840f0f0ebed29957989e6ded3cd8"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "6cba661b22a552bad729bd2b52df5f0d57d14b9789219d46d38f73c821d3a990",
+      "status": "retained_verified",
+      "url": "https://github.com/webmproject/libvpx/archive/v1.15.1.tar.gz"
+    },
+    {
+      "bytes": 1561106,
+      "component": "png",
+      "filename": "../delivery/sources/libpng-1.6.47.tar.gz",
+      "notices": [
+        {
+          "archive_member": "libpng-1.6.47/LICENSE",
+          "bytes": 5345,
+          "filename": "licenses/dependencies/native-source-notices/png/LICENSE",
+          "sha256": "16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a"
+        },
+        {
+          "archive_member": "libpng-1.6.47/ci/LICENSE_MIT.txt",
+          "bytes": 1036,
+          "filename": "licenses/dependencies/native-source-notices/png/ci/LICENSE_MIT.txt",
+          "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+        },
+        {
+          "archive_member": "libpng-1.6.47/contrib/gregbook/COPYING",
+          "bytes": 18097,
+          "filename": "licenses/dependencies/native-source-notices/png/contrib/gregbook/COPYING",
+          "sha256": "d6cb0e9e560f51085556949a84af12b79a00f10ab8b66c752537faf7cd665572"
+        },
+        {
+          "archive_member": "libpng-1.6.47/contrib/gregbook/LICENSE",
+          "bytes": 2373,
+          "filename": "licenses/dependencies/native-source-notices/png/contrib/gregbook/LICENSE",
+          "sha256": "b6a03c1803eb58ffb1f1278d5c7d4096c4c116e66dce8a7553e8c77d163c3438"
+        },
+        {
+          "archive_member": "libpng-1.6.47/contrib/pngexif/LICENSE_MIT.txt",
+          "bytes": 1036,
+          "filename": "licenses/dependencies/native-source-notices/png/contrib/pngexif/LICENSE_MIT.txt",
+          "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+        },
+        {
+          "archive_member": "libpng-1.6.47/contrib/pngminus/LICENSE.txt",
+          "bytes": 1164,
+          "filename": "licenses/dependencies/native-source-notices/png/contrib/pngminus/LICENSE.txt",
+          "sha256": "1806f1f10d393e9e377b3a8d1b968452b54f1a90378f14eeef45426946ace330"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "084115c62fe023e3d88cd78764a4d8e89763985ee4b4a085825f7a00d85eafbb",
+      "status": "retained_verified",
+      "url": "https://download.sourceforge.net/libpng/libpng-1.6.47.tar.gz"
+    },
+    {
+      "bytes": 3821241,
+      "component": "webp",
+      "filename": "../delivery/sources/webp-1.5.0.tar.gz",
+      "notices": [
+        {
+          "archive_member": "libwebp-1.5.0/COPYING",
+          "bytes": 1496,
+          "filename": "licenses/dependencies/native-source-notices/webp/COPYING",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "668c9aba45565e24c27e17f7aaf7060a399f7f31dba6c97a044e1feacb930f37",
+      "status": "retained_verified",
+      "url": "https://github.com/webmproject/libwebp/archive/refs/tags/v1.5.0.tar.gz"
+    },
+    {
+      "bytes": 60302243,
+      "component": "openh264",
+      "filename": "../delivery/sources/openh264-2.6.0.tar.gz",
+      "notices": [
+        {
+          "archive_member": "openh264-2.6.0/LICENSE",
+          "bytes": 1295,
+          "filename": "licenses/dependencies/native-source-notices/openh264/LICENSE",
+          "sha256": "dd5c1c9668512530fa5a96e4c29ac4033d70a7eeb0eed7a42fddb6dd794ebdbb"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "558544ad358283a7ab2930d69a9ceddf913f4a51ee9bf1bfb9e377322af81a69",
+      "status": "retained_verified",
+      "url": "https://github.com/cisco/openh264/archive/refs/tags/v2.6.0.tar.gz"
+    },
+    {
+      "bytes": 929581,
+      "component": "opencore-amr",
+      "filename": "../delivery/sources/opencore-amr_0.1.5.orig.tar.gz",
+      "notices": [
+        {
+          "archive_member": "opencore-amr-0.1.5/LICENSE",
+          "bytes": 10271,
+          "filename": "licenses/dependencies/native-source-notices/opencore-amr/LICENSE",
+          "sha256": "8b3f1762349248d444ab9acbafe73941254e36e1064954da56bb9ddbd5873ddb"
+        },
+        {
+          "archive_member": "opencore-amr-0.1.5/opencore/NOTICE",
+          "bytes": 12498,
+          "filename": "licenses/dependencies/native-source-notices/opencore-amr/opencore/NOTICE",
+          "sha256": "d106802b5e406073c1d10fbe9f638234c6973ebce37df71773179642085eb489"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "2c006cb9d5f651bfb5e60156dbff6af3c9d35c7bbcc9015308c0aff1e14cd341",
+      "status": "retained_verified",
+      "url": "http://deb.debian.org/debian/pool/main/o/opencore-amr/opencore-amr_0.1.5.orig.tar.gz"
+    },
+    {
+      "bytes": 845986,
+      "component": "x264",
+      "filename": "../delivery/sources/x264-32c3b801191522961102d4bea292cdb61068d0dd.tar.bz2",
+      "notices": [
+        {
+          "archive_member": "x264-32c3b801191522961102d4bea292cdb61068d0dd/COPYING",
+          "bytes": 17992,
+          "filename": "licenses/dependencies/native-source-notices/x264/COPYING",
+          "sha256": "32b1062f7da84967e7019d01ab805935caa7ab7321a7ced0e30ebe75e5df1670"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "d7748f350127cea138ad97479c385c9a35a6f8527bc6ef7a52236777cf30b839",
+      "status": "retained_verified",
+      "url": "https://code.videolan.org/videolan/x264/-/archive/32c3b801191522961102d4bea292cdb61068d0dd/x264-32c3b801191522961102d4bea292cdb61068d0dd.tar.bz2"
+    },
+    {
+      "bytes": 1725279,
+      "component": "x265",
+      "filename": "../delivery/sources/x265_4.1.tar.gz",
+      "notices": [
+        {
+          "archive_member": "x265_4.1/COPYING",
+          "bytes": 18120,
+          "filename": "licenses/dependencies/native-source-notices/x265/COPYING",
+          "sha256": "d8afb1bcc7a2cfc603683b168d6987ef0a48e59e0da3693bf55c5d33b67e2b49"
+        },
+        {
+          "archive_member": "x265_4.1/source/dynamicHDR10/LICENSE.txt",
+          "bytes": 849,
+          "filename": "licenses/dependencies/native-source-notices/x265/source/dynamicHDR10/LICENSE.txt",
+          "sha256": "47f15d63e82eb8a4de6e46471d5f96cf6d052fd5355944a002c3157880248b69"
+        },
+        {
+          "archive_member": "x265_4.1/source/dynamicHDR10/json11/LICENSE.txt",
+          "bytes": 1057,
+          "filename": "licenses/dependencies/native-source-notices/x265/source/dynamicHDR10/json11/LICENSE.txt",
+          "sha256": "950e288a2548cb33f6a90d23958806b0803f510ab17c600d661619a73ae3a6c8"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "a31699c6a89806b74b0151e5e6a7df65de4b49050482fe5ebf8a4379d7af8f29",
+      "status": "retained_verified",
+      "url": "https://bitbucket.org/multicoreware/x265_git/downloads/x265_4.1.tar.gz"
+    },
+    {
+      "bytes": 1215925,
+      "component": "gperf",
+      "filename": "../delivery/sources/gperf-3.1.tar.gz",
+      "notices": [
+        {
+          "archive_member": "gperf-3.1/COPYING",
+          "bytes": 35147,
+          "filename": "licenses/dependencies/native-source-notices/gperf/COPYING",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        }
+      ],
+      "pin_origin": "pyav-ffmpeg fab22bcb12748a05f86683ac632fdb96994d970e build recipe",
+      "sha256": "588546b945bba4b70b6a3a616e80b4ab466e3f33024a352fc2198112cdbb3ae2",
+      "status": "retained_verified",
+      "url": "http://ftp.gnu.org/pub/gnu/gperf/gperf-3.1.tar.gz"
+    },
+    {
+      "bytes": 205790,
+      "component": "pyav",
+      "filename": "../delivery/sources/pyav-7687256d87f22f78cb75bb4aba94dc6e504c9983.tar.gz",
+      "notices": [
+        {
+          "archive_member": "PyAV-7687256d87f22f78cb75bb4aba94dc6e504c9983/LICENSE.txt",
+          "bytes": 1505,
+          "filename": "licenses/dependencies/native-source-notices/pyav/LICENSE.txt",
+          "sha256": "76af0461ffb92e19f1c14449e95557d83a2dfaa1baf202d49e5f1d8746c0da19"
+        },
+        {
+          "archive_member": "PyAV-7687256d87f22f78cb75bb4aba94dc6e504c9983/docs/development/license.rst",
+          "bytes": 248,
+          "filename": "licenses/dependencies/native-source-notices/pyav/docs/development/license.rst",
+          "sha256": "ba3461d6e2fb2f6641e2bf5f111716a2fb1e0e420788f96e3eb4ec005e68e296"
+        }
+      ],
+      "pin_origin": "PyAV v16.0.1 exact commit",
+      "sha256": "e94aaf48e1a43c40cf02137f1a8d4a52b381790d568b2dbd163a5f83059124ba",
+      "status": "retained_verified",
+      "url": "https://codeload.github.com/PyAV-Org/PyAV/tar.gz/7687256d87f22f78cb75bb4aba94dc6e504c9983"
+    },
+    {
+      "bytes": 15857,
+      "component": "pyav-ffmpeg-recipes",
+      "filename": "../delivery/sources/pyav-ffmpeg-fab22bcb12748a05f86683ac632fdb96994d970e.tar.gz",
+      "notices": [],
+      "pin_origin": "Vendor 8.0-2 exact commit, includes all patches and CI build recipe",
+      "sha256": "d06a6e071dc9cef1be1ddcdc16b60b8a7a88f742f373f5d02824a4ef7f305385",
+      "status": "retained_verified",
+      "url": "https://codeload.github.com/PyAV-Org/pyav-ffmpeg/tar.gz/fab22bcb12748a05f86683ac632fdb96994d970e"
+    },
+    {
+      "bytes": 20276440,
+      "component": "numpy",
+      "download_url": "https://files.pythonhosted.org/packages/76/21/7d2a95e4bba9dc13d043ee156a356c0a8f0c6309dff6b21b4d71a073b8a8/numpy-2.2.6.tar.gz",
+      "filename": "../delivery/sources/numpy-2.2.6.tar.gz",
+      "notices": [
+        {
+          "archive_member": "numpy-2.2.6/.spin/LICENSE",
+          "bytes": 1539,
+          "filename": "licenses/dependencies/native-source-notices/numpy/.spin/LICENSE",
+          "sha256": "990e6a6dbaee82e655163c3d2a51d1002471e5c0964da4881bc193eaa6a8ee3b"
+        },
+        {
+          "archive_member": "numpy-2.2.6/LICENSE.txt",
+          "bytes": 1543,
+          "filename": "licenses/dependencies/native-source-notices/numpy/LICENSE.txt",
+          "sha256": "01fb016849aa427edb1bbbbd55f91c26ca6cadb32a5b20e7f000655dd05b0760"
+        },
+        {
+          "archive_member": "numpy-2.2.6/doc/source/_static/scipy-mathjax/LICENSE",
+          "bytes": 11358,
+          "filename": "licenses/dependencies/native-source-notices/numpy/doc/source/_static/scipy-mathjax/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "archive_member": "numpy-2.2.6/doc/source/license.rst",
+          "bytes": 87,
+          "filename": "licenses/dependencies/native-source-notices/numpy/doc/source/license.rst",
+          "sha256": "563953e4bf6aba42f430420da7494dce2747f60d56e82ca165e24dfaf766d256"
+        },
+        {
+          "archive_member": "numpy-2.2.6/numpy/_build_utils/tempita/LICENSE.txt",
+          "bytes": 1072,
+          "filename": "licenses/dependencies/native-source-notices/numpy/numpy/_build_utils/tempita/LICENSE.txt",
+          "sha256": "743b0f4a0087fe3607167113fffab6f2ca069c8da321763697ab5d0d8411634a"
+        },
+        {
+          "archive_member": "numpy-2.2.6/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+          "bytes": 1018,
+          "filename": "licenses/dependencies/native-source-notices/numpy/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+          "sha256": "fbc539f47d0cf83bc61378080fb873d5c14630126cacbfe754035c3926daa5ec"
+        },
+        {
+          "archive_member": "numpy-2.2.6/numpy/_core/src/common/pythoncapi-compat/COPYING",
+          "bytes": 690,
+          "filename": "licenses/dependencies/native-source-notices/numpy/numpy/_core/src/common/pythoncapi-compat/COPYING",
+          "sha256": "3f2c1ffa76383a55ae0aac01c9737cd70050dff63e1f026694fbe9d662573c98"
+        },
+        {
+          "archive_member": "numpy-2.2.6/numpy/_core/src/highway/LICENSE",
+          "bytes": 11356,
+          "filename": "licenses/dependencies/native-source-notices/numpy/numpy/_core/src/highway/LICENSE",
+          "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1"
+        },
+        {
+          "archive_member": "numpy-2.2.6/numpy/_core/src/highway/LICENSE-BSD3",
+          "bytes": 1515,
+          "filename": "licenses/dependencies/native-source-notices/numpy/numpy/_core/src/highway/LICENSE-BSD3",
+          "sha256": "d25e82e26acd42ca3ccc9993622631163425b869b9e16284226d534cff6470f2"
+        },
+        {
+          "archive_member": "numpy-2.2.6/numpy/_core/src/highway/debian/copyright",
+          "bytes": 825,
+          "filename": "licenses/dependencies/native-source-notices/numpy/numpy/_core/src/highway/debian/copyright",
+          "sha256": "6e4ecf1cae052b678ea3178dd4b3652d581ee66a82d58db8800dd7d80dd6de76"
+        },
+        {
+          "archive_member": "numpy-2.2.6/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+          "bytes": 1514,
+          "filename": "licenses/dependencies/native-source-notices/numpy/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+          "sha256": "211e7d737d6179a08f791ebb0a99897ce7cd2457410c542876d125576edfe910"
+        },
+        {
+          "archive_member": "numpy-2.2.6/numpy/_core/src/umath/svml/LICENSE",
+          "bytes": 1543,
+          "filename": "licenses/dependencies/native-source-notices/numpy/numpy/_core/src/umath/svml/LICENSE",
+          "sha256": "c17011467b4fe6e20fbfbeda4df09e58c2bca5480a063e55735a4000a379aad9"
+        },
+        {
+          "archive_member": "numpy-2.2.6/numpy/fft/pocketfft/LICENSE.md",
+          "bytes": 1498,
+          "filename": "licenses/dependencies/native-source-notices/numpy/numpy/fft/pocketfft/LICENSE.md",
+          "sha256": "a85ca13fdf90160b64a0698215868c13b74d835ad0a4e2ba44713b8c5058a056"
+        },
+        {
+          "archive_member": "numpy-2.2.6/numpy/linalg/lapack_lite/LICENSE.txt",
+          "bytes": 2266,
+          "filename": "licenses/dependencies/native-source-notices/numpy/numpy/linalg/lapack_lite/LICENSE.txt",
+          "sha256": "a14cc25e10d40a3aa705b7de2fb764a6535d8ee9b2db4e1724900585457dfd55"
+        },
+        {
+          "archive_member": "numpy-2.2.6/numpy/ma/LICENSE",
+          "bytes": 1593,
+          "filename": "licenses/dependencies/native-source-notices/numpy/numpy/ma/LICENSE",
+          "sha256": "05f3b88351988ecfad10abe92c0c50e5875c6452d5009a0084cc291551ffcca6"
+        },
+        {
+          "archive_member": "numpy-2.2.6/numpy/random/LICENSE.md",
+          "bytes": 3511,
+          "filename": "licenses/dependencies/native-source-notices/numpy/numpy/random/LICENSE.md",
+          "sha256": "103166b62b80443afb9eb3488e052ea06be0cff566b908f199e561fde49af19f"
+        },
+        {
+          "archive_member": "numpy-2.2.6/numpy/random/src/distributions/LICENSE.md",
+          "bytes": 2745,
+          "filename": "licenses/dependencies/native-source-notices/numpy/numpy/random/src/distributions/LICENSE.md",
+          "sha256": "469778be8f33d54e1bcaab28c281cc472916d2d273f835e55bc487d30503face"
+        },
+        {
+          "archive_member": "numpy-2.2.6/numpy/random/src/mt19937/LICENSE.md",
+          "bytes": 2926,
+          "filename": "licenses/dependencies/native-source-notices/numpy/numpy/random/src/mt19937/LICENSE.md",
+          "sha256": "0e111337b25494a773106695f0e799f642b8567aaacca4f116a74a8177179156"
+        },
+        {
+          "archive_member": "numpy-2.2.6/numpy/random/src/pcg64/LICENSE.md",
+          "bytes": 1154,
+          "filename": "licenses/dependencies/native-source-notices/numpy/numpy/random/src/pcg64/LICENSE.md",
+          "sha256": "e7d4f4fb20358f314210a892ae17351e04993813646f697ec387385ca2a36918"
+        },
+        {
+          "archive_member": "numpy-2.2.6/numpy/random/src/philox/LICENSE.md",
+          "bytes": 1509,
+          "filename": "licenses/dependencies/native-source-notices/numpy/numpy/random/src/philox/LICENSE.md",
+          "sha256": "6f5828a57223d4cc7f8ea505a2623e7b978b242752c1515e355f46ba2cec1800"
+        },
+        {
+          "archive_member": "numpy-2.2.6/numpy/random/src/sfc64/LICENSE.md",
+          "bytes": 1226,
+          "filename": "licenses/dependencies/native-source-notices/numpy/numpy/random/src/sfc64/LICENSE.md",
+          "sha256": "9d4098846018319cd68e228ee6220361787f73bccbf00237a85e4fc9621b998f"
+        },
+        {
+          "archive_member": "numpy-2.2.6/numpy/random/src/splitmix64/LICENSE.md",
+          "bytes": 332,
+          "filename": "licenses/dependencies/native-source-notices/numpy/numpy/random/src/splitmix64/LICENSE.md",
+          "sha256": "268b0ca06759d31ea3ca68dd35f20e877916e927b1c2a835e4592a3c4354b1f9"
+        },
+        {
+          "archive_member": "numpy-2.2.6/tools/wheels/LICENSE_linux.txt",
+          "bytes": 45231,
+          "filename": "licenses/dependencies/native-source-notices/numpy/tools/wheels/LICENSE_linux.txt",
+          "sha256": "2c324f77b8b88fcf4420193f45da0f3c5d75b077e8745f2cfede8ec600734c39"
+        },
+        {
+          "archive_member": "numpy-2.2.6/tools/wheels/LICENSE_osx.txt",
+          "bytes": 45262,
+          "filename": "licenses/dependencies/native-source-notices/numpy/tools/wheels/LICENSE_osx.txt",
+          "sha256": "d252b7176ffdfd0dc378b0b159d192330ed4863fd1407f44af5c3b835d34c23d"
+        },
+        {
+          "archive_member": "numpy-2.2.6/tools/wheels/LICENSE_win32.txt",
+          "bytes": 44238,
+          "filename": "licenses/dependencies/native-source-notices/numpy/tools/wheels/LICENSE_win32.txt",
+          "sha256": "ae1a2397fe278af63c029218138beae3844bcd0b9e31019cdbc3386ead311348"
+        },
+        {
+          "archive_member": "numpy-2.2.6/vendored-meson/meson/COPYING",
+          "bytes": 11358,
+          "filename": "licenses/dependencies/native-source-notices/numpy/vendored-meson/meson/COPYING",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "archive_member": "numpy-2.2.6/vendored-meson/meson/docs/theme/extra/templates/license.html",
+          "bytes": 168,
+          "filename": "licenses/dependencies/native-source-notices/numpy/vendored-meson/meson/docs/theme/extra/templates/license.html",
+          "sha256": "15fcbcade0003df4b37350f12bea7dfeb25d4d2ac9e99d12d893773c4d5359fd"
+        },
+        {
+          "archive_member": "numpy-2.2.6/vendored-meson/meson/packaging/License.rtf",
+          "bytes": 11098,
+          "filename": "licenses/dependencies/native-source-notices/numpy/vendored-meson/meson/packaging/License.rtf",
+          "sha256": "e3e8d7b15b2021c994047314ad0ac5e367561f64771a60a85a9c0952d8cd4c3a"
+        },
+        {
+          "archive_member": "numpy-2.2.6/vendored-meson/meson/packaging/macpages/English.lproj/license.html",
+          "bytes": 10921,
+          "filename": "licenses/dependencies/native-source-notices/numpy/vendored-meson/meson/packaging/macpages/English.lproj/license.html",
+          "sha256": "bca11d525505d21cdfb021e634b0f1d48ece827f9bedcf8cd41356c48a09be24"
+        }
+      ],
+      "pin_origin": "Exact NumPy 2.2.6 PyPI sdist SHA-256; release source commit 2b686f659642080e2fc708719385de6e8be0955f",
+      "sha256": "e29554e2bef54a90aa5cc07da6ce955accb83f21ab5de01a62c8478897b264fd",
+      "status": "retained_verified",
+      "url": "https://files.pythonhosted.org/packages/76/21/7d2a95e4bba9dc13d043ee156a356c0a8f0c6309dff6b21b4d71a073b8a8/numpy-2.2.6.tar.gz"
+    },
+    {
+      "bytes": 401732,
+      "component": "openblas-wheel-recipes",
+      "download_url": "https://codeload.github.com/MacPython/openblas-libs/tar.gz/510428188c2a87260a0593796af9ce425f86ad8e",
+      "filename": "../delivery/sources/openblas-libs-510428188c2a87260a0593796af9ce425f86ad8e.tar.gz",
+      "notices": [
+        {
+          "archive_member": "openblas-libs-510428188c2a87260a0593796af9ce425f86ad8e/LICENSE.txt",
+          "bytes": 1319,
+          "filename": "licenses/dependencies/native-source-notices/openblas-wheel-recipes/LICENSE.txt",
+          "sha256": "8bcce7698314809161cc3c9a1bcad21af2c754f4219f269bbd0056b3a6e1f4a8"
+        },
+        {
+          "archive_member": "openblas-libs-510428188c2a87260a0593796af9ce425f86ad8e/objconv/LICENSE.txt",
+          "bytes": 1735,
+          "filename": "licenses/dependencies/native-source-notices/openblas-wheel-recipes/objconv/LICENSE.txt",
+          "sha256": "5ae05de7f12a45d8df1234b954cc8923bc9befbd1ae4d2a48eecbc2e1f152011"
+        },
+        {
+          "archive_member": "openblas-libs-510428188c2a87260a0593796af9ce425f86ad8e/tools/LICENSE_linux.txt",
+          "bytes": 45243,
+          "filename": "licenses/dependencies/native-source-notices/openblas-wheel-recipes/tools/LICENSE_linux.txt",
+          "sha256": "d853154e6fe80fc7c8c6f50f25fa187935ca9498c3104c78db6fd0d3c1afd35a"
+        },
+        {
+          "archive_member": "openblas-libs-510428188c2a87260a0593796af9ce425f86ad8e/tools/LICENSE_osx.txt",
+          "bytes": 45274,
+          "filename": "licenses/dependencies/native-source-notices/openblas-wheel-recipes/tools/LICENSE_osx.txt",
+          "sha256": "a902b8556094fde8b8c882c4bd11ce533c1ddb7ac925e98c7e4628a100eed877"
+        },
+        {
+          "archive_member": "openblas-libs-510428188c2a87260a0593796af9ce425f86ad8e/tools/LICENSE_win32.txt",
+          "bytes": 44231,
+          "filename": "licenses/dependencies/native-source-notices/openblas-wheel-recipes/tools/LICENSE_win32.txt",
+          "sha256": "1ce4c83d89bc30a0a97d4bc18d72ccaa9d3cb7c90ba1408c6b3e29ebf0c5a71c"
+        }
+      ],
+      "pin_origin": "scipy-openblas64 v0.3.29.0.0 exact recipe commit; NumPy exact CI dependency",
+      "sha256": "dfb3e4463a52e0deef5f4ee2ab0b3e94ffa1d2f28f74447b09a0ac5406dc11b8",
+      "status": "retained_verified",
+      "url": "https://codeload.github.com/MacPython/openblas-libs/tar.gz/510428188c2a87260a0593796af9ce425f86ad8e"
+    },
+    {
+      "bytes": 24707913,
+      "component": "openblas",
+      "download_url": "https://codeload.github.com/OpenMathLib/OpenBLAS/tar.gz/8795fc7985635de1ecf674b87e2008a15097ffab",
+      "filename": "../delivery/sources/openblas-8795fc7985635de1ecf674b87e2008a15097ffab.tar.gz",
+      "notices": [
+        {
+          "archive_member": "OpenBLAS-8795fc7985635de1ecf674b87e2008a15097ffab/LICENSE",
+          "bytes": 1548,
+          "filename": "licenses/dependencies/native-source-notices/openblas/LICENSE",
+          "sha256": "190b5a9c8d9723fe958ad33916bd7346d96fab3c5ea90832bb02d854f620fcff"
+        },
+        {
+          "archive_member": "OpenBLAS-8795fc7985635de1ecf674b87e2008a15097ffab/ctest/LICENSE",
+          "bytes": 963,
+          "filename": "licenses/dependencies/native-source-notices/openblas/ctest/LICENSE",
+          "sha256": "c1ceeff23f242ddac805ba9d332f58b559454ec00447e65540c0e818f7de69da"
+        },
+        {
+          "archive_member": "OpenBLAS-8795fc7985635de1ecf674b87e2008a15097ffab/lapack-netlib/LAPACKE/LICENSE",
+          "bytes": 1545,
+          "filename": "licenses/dependencies/native-source-notices/openblas/lapack-netlib/LAPACKE/LICENSE",
+          "sha256": "871f415ebd2fd06c7ab8cc3c0016aa2d26b918622345116e2d0c740b688d4843"
+        },
+        {
+          "archive_member": "OpenBLAS-8795fc7985635de1ecf674b87e2008a15097ffab/lapack-netlib/LICENSE",
+          "bytes": 2266,
+          "filename": "licenses/dependencies/native-source-notices/openblas/lapack-netlib/LICENSE",
+          "sha256": "978539245c405775bf347b1256c36df4daf8b69a64b099e94b1d53742201621e"
+        },
+        {
+          "archive_member": "OpenBLAS-8795fc7985635de1ecf674b87e2008a15097ffab/reference/LICENSE",
+          "bytes": 963,
+          "filename": "licenses/dependencies/native-source-notices/openblas/reference/LICENSE",
+          "sha256": "c1ceeff23f242ddac805ba9d332f58b559454ec00447e65540c0e818f7de69da"
+        },
+        {
+          "archive_member": "OpenBLAS-8795fc7985635de1ecf674b87e2008a15097ffab/relapack/LICENSE",
+          "bytes": 1079,
+          "filename": "licenses/dependencies/native-source-notices/openblas/relapack/LICENSE",
+          "sha256": "abd17b9664b38cfab093e7cca625ac08d3a686fc63142ea58c27bae15969dd3a"
+        },
+        {
+          "archive_member": "OpenBLAS-8795fc7985635de1ecf674b87e2008a15097ffab/test/LICENSE",
+          "bytes": 963,
+          "filename": "licenses/dependencies/native-source-notices/openblas/test/LICENSE",
+          "sha256": "c1ceeff23f242ddac805ba9d332f58b559454ec00447e65540c0e818f7de69da"
+        }
+      ],
+      "pin_origin": "OpenBLAS v0.3.29 exact commit selected by scipy-openblas64 recipe",
+      "sha256": "f5ff825b3a82417d47c2ba97606ce8a5d868f863e555025f5d4112e6dfd62e2f",
+      "status": "retained_verified",
+      "url": "https://codeload.github.com/OpenMathLib/OpenBLAS/tar.gz/8795fc7985635de1ecf674b87e2008a15097ffab"
+    },
+    {
+      "bytes": 570141,
+      "component": "qt-supermodule-recipes",
+      "download_url": "https://codeload.github.com/qt/qt5/tar.gz/56657e036f579ae0b858ae8c9659a0f7b7a53407",
+      "filename": "../delivery/sources/qt5-56657e036f579ae0b858ae8c9659a0f7b7a53407.tar.gz",
+      "notices": [
+        {
+          "archive_member": "qt5-56657e036f579ae0b858ae8c9659a0f7b7a53407/LICENSES/BSD-3-Clause.txt",
+          "bytes": 1469,
+          "filename": "licenses/dependencies/native-source-notices/qt-supermodule-recipes/LICENSES/BSD-3-Clause.txt",
+          "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+        },
+        {
+          "archive_member": "qt5-56657e036f579ae0b858ae8c9659a0f7b7a53407/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "bytes": 22955,
+          "filename": "licenses/dependencies/native-source-notices/qt-supermodule-recipes/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+        },
+        {
+          "archive_member": "qt5-56657e036f579ae0b858ae8c9659a0f7b7a53407/LICENSES/GPL-2.0-only.txt",
+          "bytes": 18092,
+          "filename": "licenses/dependencies/native-source-notices/qt-supermodule-recipes/LICENSES/GPL-2.0-only.txt",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "archive_member": "qt5-56657e036f579ae0b858ae8c9659a0f7b7a53407/LICENSES/GPL-3.0-only.txt",
+          "bytes": 35147,
+          "filename": "licenses/dependencies/native-source-notices/qt-supermodule-recipes/LICENSES/GPL-3.0-only.txt",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "archive_member": "qt5-56657e036f579ae0b858ae8c9659a0f7b7a53407/LICENSES/LGPL-3.0-only.txt",
+          "bytes": 7651,
+          "filename": "licenses/dependencies/native-source-notices/qt-supermodule-recipes/LICENSES/LGPL-3.0-only.txt",
+          "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+        },
+        {
+          "archive_member": "qt5-56657e036f579ae0b858ae8c9659a0f7b7a53407/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "bytes": 462,
+          "filename": "licenses/dependencies/native-source-notices/qt-supermodule-recipes/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+        },
+        {
+          "archive_member": "qt5-56657e036f579ae0b858ae8c9659a0f7b7a53407/LICENSES/Qt-GPL-exception-1.0.txt",
+          "bytes": 965,
+          "filename": "licenses/dependencies/native-source-notices/qt-supermodule-recipes/LICENSES/Qt-GPL-exception-1.0.txt",
+          "sha256": "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2"
+        }
+      ],
+      "pin_origin": "Exact Qt supermodule dependency declared by PySide 6.10.1 coin/dependencies.yaml; includes ARM64 packaging configure recipe",
+      "sha256": "93c333da9560deeddc8f4bb27624b7283087a1eb4e8fc471ba7c59744b655d02",
+      "status": "retained_verified",
+      "url": "https://codeload.github.com/qt/qt5/tar.gz/56657e036f579ae0b858ae8c9659a0f7b7a53407"
+    },
+    {
+      "bytes": 50234516,
+      "component": "qtbase",
+      "filename": "../delivery/sources/qtbase-everywhere-src-6.10.1.tar.xz",
+      "notices": [
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/AFL-2.1.txt",
+          "bytes": 8948,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/AFL-2.1.txt",
+          "sha256": "93bb4f7417aa775bab9026cc3d0af28aeb64451fc5a8ec651876785edd8eaf9b"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/Apache-2.0.txt",
+          "bytes": 10398,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/Apache-2.0.txt",
+          "sha256": "e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/BSD-2-Clause.txt",
+          "bytes": 1276,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/BSD-2-Clause.txt",
+          "sha256": "8fda146749ca071ac9cdce2e24d25444676ea48d1f9dccc2b7c15c054b717db8"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/BSD-3-Clause.txt",
+          "bytes": 1469,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/BSD-3-Clause.txt",
+          "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/BSD-4-Clause.txt",
+          "bytes": 1672,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/BSD-4-Clause.txt",
+          "sha256": "83faa0d205c316ce3efeafee465b6a165914fb29595968c08dc6437021b7b6fd"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/BSL-1.0.txt",
+          "bytes": 1340,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/BSL-1.0.txt",
+          "sha256": "3abd6471b9a9a08d65ce771143f8e278bb4c1aeb10c1c2d476935a6b049653f5"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/Bitstream-Vera.txt",
+          "bytes": 8816,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/Bitstream-Vera.txt",
+          "sha256": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/CC0-1.0.txt",
+          "bytes": 7048,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/CC0-1.0.txt",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/FTL.txt",
+          "bytes": 6743,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/FTL.txt",
+          "sha256": "08c135755dd589039470f1fdbb400daaabaaa50d0b366d19cebff4d22986baa1"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "bytes": 22955,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/GPL-2.0-only.txt",
+          "bytes": 18092,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/GPL-2.0-only.txt",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/GPL-2.0-or-later.txt",
+          "bytes": 18092,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/GPL-2.0-or-later.txt",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/GPL-3.0-only.txt",
+          "bytes": 35147,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/GPL-3.0-only.txt",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/HPND.txt",
+          "bytes": 1188,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/HPND.txt",
+          "sha256": "67ac968431270291f5e9cd3ed76705e1169f57082ee102093b2543b28cef63cf"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/IJG.txt",
+          "bytes": 1815,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/IJG.txt",
+          "sha256": "1cb448f5e2e6d3aca60943f4eee1a04675628dc0266a074a42bc1560ebc28d61"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/IPL-1.0.txt",
+          "bytes": 11789,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/IPL-1.0.txt",
+          "sha256": "d5328e672fb1bff47ee18e890784541453380081cf3771bb7b3c06fc19c7d503"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/Imlib2.txt",
+          "bytes": 1986,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/Imlib2.txt",
+          "sha256": "8846f2baba1a7f4c36f7ca19a923a000d8a21afa37cf0fe006f6ce88a6058a89"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/LGPL-2.1-or-later.txt",
+          "bytes": 25906,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/LGPL-2.1-or-later.txt",
+          "sha256": "1ccf09bf2f598308df4bed9cd8e9657dc5cd0973d2800318f2e241486e2edf3f"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/LGPL-3.0-only.txt",
+          "bytes": 7651,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/LGPL-3.0-only.txt",
+          "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/Libpng.txt",
+          "bytes": 4120,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/Libpng.txt",
+          "sha256": "58fe669792f9b4e0740bf75ecfe90b5326128bb2ce7e27e1c342abd9db4d8ea6"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/LicenseRef-BSD-3-Clause-with-PCRE2-Binary-Like-Packages-Exception.txt",
+          "bytes": 1852,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/LicenseRef-BSD-3-Clause-with-PCRE2-Binary-Like-Packages-Exception.txt",
+          "sha256": "0526625fcc746a42d3f19a0ab357d3dc8479fdbe3bfd168825498f50215c7a63"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/LicenseRef-ICC-License.txt",
+          "bytes": 463,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/LicenseRef-ICC-License.txt",
+          "sha256": "9e34ff47b3a44814e183342e7e198d127a6740e29d20e8381fba7688dafc79dd"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/LicenseRef-Lcs-Telegraphics.txt",
+          "bytes": 139,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/LicenseRef-Lcs-Telegraphics.txt",
+          "sha256": "c10225ebbd5191bfdd761b0d7752c785f2453ab665d6c454473fb12d254668aa"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "bytes": 462,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/LicenseRef-SHA1-Public-Domain.txt",
+          "bytes": 144,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/LicenseRef-SHA1-Public-Domain.txt",
+          "sha256": "65d86b8ec6b1cd8b8f6e64fd8710274ba00d6a3c520e00dfdcd1c3d2071f3305"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/Linux-syscall-note.txt",
+          "bytes": 624,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/Linux-syscall-note.txt",
+          "sha256": "3f9e477523febab58de8b716ccfbcf02e6ef1c8e7728953905e8558637abe2a9"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/MIT-Khronos-old.txt",
+          "bytes": 1306,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/MIT-Khronos-old.txt",
+          "sha256": "3c58021633974f9ed3c3d445a374240a5244fd039628f4d7f6f3e674bc8e6694"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/MIT-open-group.txt",
+          "bytes": 897,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/MIT-open-group.txt",
+          "sha256": "c55d2ab72d8a4f9e9cd8fbd1379268e575e8cfa16874affa5899b75a6d754514"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/MIT.txt",
+          "bytes": 1111,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/MIT.txt",
+          "sha256": "d040359701c01996a017d5c515678929cd1b0625e64cb86db44025fbb6cdf1fc"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/MPL-2.0.txt",
+          "bytes": 16726,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/MPL-2.0.txt",
+          "sha256": "3f3d9e0024b1921b067d6f7f88deb4a60cbe7a78e76c64e3f1d7fc3b779b9d04"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/Qt-GPL-exception-1.0.txt",
+          "bytes": 965,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/Qt-GPL-exception-1.0.txt",
+          "sha256": "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/SPL-1.0.txt",
+          "bytes": 23547,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/SPL-1.0.txt",
+          "sha256": "f58f2f30909982445f97f1a61667261920a7caeab21ef5bea1b740f5b144d141"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/Unicode-3.0.txt",
+          "bytes": 1995,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/Unicode-3.0.txt",
+          "sha256": "80bb6294022d8764adb36a9d65ebb6bd94efb1865918a71e31e6c247607d7634"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/X11.txt",
+          "bytes": 1338,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/X11.txt",
+          "sha256": "e2936c6509784b4f0ec27bac74182393866fad9422b29a70e085ff14aba87193"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/Xerox.txt",
+          "bytes": 965,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/Xerox.txt",
+          "sha256": "b6bc52205d01e10cf43dbb7b8aec06dcaa3b21d1486e7c9c0bec329ee8244d8d"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/Zlib.txt",
+          "bytes": 1465,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/Zlib.txt",
+          "sha256": "d7e3139972874dc8abdbbfce27ec1e6f942b28279dd7d27453630a8b4610e080"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/blessing.txt",
+          "bytes": 244,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/blessing.txt",
+          "sha256": "592db1199aab67aafe4515db9808b420db122083807c5329b2f061951e79acbe"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/LICENSES/libpng-2.0.txt",
+          "bytes": 5345,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/LICENSES/libpng-2.0.txt",
+          "sha256": "7317e078e2d3b5d7ba5a6159e650945153262b44b76f6700f8e9edb261c5143e"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/cmake/3rdparty/extra-cmake-modules/COPYING-CMAKE-SCRIPTS",
+          "bytes": 1327,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/cmake/3rdparty/extra-cmake-modules/COPYING-CMAKE-SCRIPTS",
+          "sha256": "46cde7dc11e64c78d650b4851b88f6704b4665ff60f22a1caf68ceb15e217e5b"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/cmake/3rdparty/kwin/COPYING-CMAKE-SCRIPTS",
+          "bytes": 1327,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/cmake/3rdparty/kwin/COPYING-CMAKE-SCRIPTS",
+          "sha256": "46cde7dc11e64c78d650b4851b88f6704b4665ff60f22a1caf68ceb15e217e5b"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/D3D12MemoryAllocator/LICENSE.txt",
+          "bytes": 1099,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/D3D12MemoryAllocator/LICENSE.txt",
+          "sha256": "1b3941c52b26d42c510afbdf205a8b96a6d64f5a7b8ebff0287979fd91dfd52f"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/VulkanMemoryAllocator/LICENSE.txt",
+          "bytes": 1099,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/VulkanMemoryAllocator/LICENSE.txt",
+          "sha256": "846d97c8b74ccaa92b9ad031140a04363b3b3985f318094552f297b8bda1c68e"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/android/LICENSE",
+          "bytes": 525,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/android/LICENSE",
+          "sha256": "4a51cf7f724f51bedb5fa4f9583a2762f1db8d05e43a577e2487c7aab2fdce18"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/blake2/COPYING",
+          "bytes": 17914,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/blake2/COPYING",
+          "sha256": "4103f471877ed0bae500752c5fcd7ecca409d4a4a8dc2ad40437daba60f1a2bc"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/double-conversion/LICENSE",
+          "bytes": 1527,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/double-conversion/LICENSE",
+          "sha256": "4af93c12062c58058378de2397dc1c92bbff9ddfb1d583a01c84127557ce97ca"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/easing/LICENSE",
+          "bytes": 1505,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/easing/LICENSE",
+          "sha256": "92fac99458f1754b73edf50f9c9983e0efaa06ad96e2afd5e538c79f45b4b191"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/forkfd/LICENSE",
+          "bytes": 1148,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/forkfd/LICENSE",
+          "sha256": "d0d683ae18e78fbef90eb41168fb781920da2d12bf80704490f0882915c18ae0"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/freetype/LICENSE.txt",
+          "bytes": 26234,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/freetype/LICENSE.txt",
+          "sha256": "bf543cdda11864477b8d2ca2aa9afc2aaa8f9133461b4d962ed6ec73646256a1"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/gradle/LICENSE",
+          "bytes": 23622,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/gradle/LICENSE",
+          "sha256": "9536d88ea948603d18e232a13f5958d67807cd80828036b082bff171d2cf0703"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/harfbuzz-ng/COPYING",
+          "bytes": 1971,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/harfbuzz-ng/COPYING",
+          "sha256": "ba8f810f2455c2f08e2d56bb49b72f37fcf68f1f4fade38977cfd7372050ad64"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/icc/LICENSE.txt",
+          "bytes": 463,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/icc/LICENSE.txt",
+          "sha256": "9e34ff47b3a44814e183342e7e198d127a6740e29d20e8381fba7688dafc79dd"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/libjpeg/COPYRIGHT.txt",
+          "bytes": 580,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/libjpeg/COPYRIGHT.txt",
+          "sha256": "7a5ab11868180be3b636e8306a95c9dc96b10e2591196a6d9b5a0949b780431e"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/libjpeg/LICENSE",
+          "bytes": 5620,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/libjpeg/LICENSE",
+          "sha256": "2189dc45a8fe96204069f8124caa53a148dfdc193f50f584c6ca7849a6072872"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/libpng/LICENSE",
+          "bytes": 5345,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/libpng/LICENSE",
+          "sha256": "16d9daaafbf63a31a5bdc91d4600972548fef5aaa1244202393288dbd079c49a"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/libpsl/src/LICENSE.chromium",
+          "bytes": 1664,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/libpsl/src/LICENSE.chromium",
+          "sha256": "1d7f52747a9169751cdf2641a8299c0098e9ecdf9429296ffd55bdb14c9ed5b3"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/md4c/LICENSE.md",
+          "bytes": 1096,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/md4c/LICENSE.md",
+          "sha256": "d30937367d5413e7eaa218b1640b8946ff76fd34d97152f6979fd96169d5d0fc"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/pcre2/LICENCE.md",
+          "bytes": 4011,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/pcre2/LICENCE.md",
+          "sha256": "197d8a73ffee0d6b09adba2f9c677b5f5aede24edf89258a68e48248d010d811"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/pcre2/LICENSE-SLJIT",
+          "bytes": 1444,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/pcre2/LICENSE-SLJIT",
+          "sha256": "5f216505c0f6ea3273caec89e766eef93cdeb7bbb0c429f9360116d7c938feeb"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/pixman/LICENSE",
+          "bytes": 1092,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/pixman/LICENSE",
+          "sha256": "942c4f2a80394d3f53599b8382e9f27349b95c45d92b69b84f26d404f4dd74a5"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/rfc6234/LICENSE",
+          "bytes": 1568,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/rfc6234/LICENSE",
+          "sha256": "7ccebd514aaabc86192f957d773cebf06577c12fe9f25ecd419c6cac5da7a14c"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/tinycbor/LICENSE",
+          "bytes": 1074,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/tinycbor/LICENSE",
+          "sha256": "3c6ba0b5bfa7830505301ffb336a17b0748e0d61c4d34216e9dc98f10e40395e"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/xcb/LICENSE",
+          "bytes": 1246,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/xcb/LICENSE",
+          "sha256": "82775191bc05f85b40404d77bb69b1edeaeb4033f48387e9e5eab4dd67f5d6f1"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/3rdparty/zlib/LICENSE",
+          "bytes": 1465,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/3rdparty/zlib/LICENSE",
+          "sha256": "d7e3139972874dc8abdbbfce27ec1e6f942b28279dd7d27453630a8b4610e080"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/corelib/kernel/LICENSE.QEVENTDISPATCHER_CF.txt",
+          "bytes": 1501,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/corelib/kernel/LICENSE.QEVENTDISPATCHER_CF.txt",
+          "sha256": "e9e5b9f66d21c0e88a4179525ab39cd8d7eac9af78a8404f322c32b0874783d5"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/dbus/LICENSE.LIBDBUS-1.txt",
+          "bytes": 27248,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/dbus/LICENSE.LIBDBUS-1.txt",
+          "sha256": "ad90aa08bb1a9b7056aa51e2e215b36630855457cde5dffd36aa0faa7b169f24"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/gui/opengl/LICENSE.KHRONOS.txt",
+          "bytes": 1084,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/gui/opengl/LICENSE.KHRONOS.txt",
+          "sha256": "2e484f3c26ff5008c704a3ca9dd809d43f24a004a1abb6c202660fbff0d19715"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/gui/painting/LICENSE.QIMAGETRANSFORM.txt",
+          "bytes": 3004,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/gui/painting/LICENSE.QIMAGETRANSFORM.txt",
+          "sha256": "46b3cbfa2f2946b93291506351e9be1dd0a28d2a53260f5aa488abd36fbeca9d"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/gui/painting/LICENSE.XCONSORTIUM.txt",
+          "bytes": 2294,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/gui/painting/LICENSE.XCONSORTIUM.txt",
+          "sha256": "a216b01291eb38fc1af93cfccf1fc67b48d9923612e517c2a695e95b3f03c22c"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/gui/rhi/LICENSE.MiniEngine.txt",
+          "bytes": 1077,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/gui/rhi/LICENSE.MiniEngine.txt",
+          "sha256": "cf248820bf1178370bb4f1670a59f8748d46bc96d0f64080cd631511c6046409"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/gui/text/LICENSE.AGLFN.txt",
+          "bytes": 1425,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/gui/text/LICENSE.AGLFN.txt",
+          "sha256": "40818155548ff41c67d3a40edf355e9658992b292c227f4c1147425cedc746c6"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/gui/vulkan/LICENSE.txt",
+          "bytes": 11473,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/gui/vulkan/LICENSE.txt",
+          "sha256": "5f618873b0cdd1e84c611c5529212c2524bfc887bdfd7d1f3b568bad3c649612"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/plugins/platforms/cocoa/LICENSE.COCOA.txt",
+          "bytes": 1501,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/plugins/platforms/cocoa/LICENSE.COCOA.txt",
+          "sha256": "e9e5b9f66d21c0e88a4179525ab39cd8d7eac9af78a8404f322c32b0874783d5"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/testinternal/3rdparty/cmake/Copyright.txt",
+          "bytes": 5477,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/testinternal/3rdparty/cmake/Copyright.txt",
+          "sha256": "0676e30827684487aa0ea8f72f01e9460a6320fa34a2888df0ad1dd3e8a06eb8"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/testlib/3rdparty/catch2/LICENSE.txt",
+          "bytes": 1338,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/testlib/3rdparty/catch2/LICENSE.txt",
+          "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/testlib/3rdparty/cycle/LICENSE.txt",
+          "bytes": 1023,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/testlib/3rdparty/cycle/LICENSE.txt",
+          "sha256": "cb5aedb296c5246d1f22e9099f925a65146f9f0d6b4eebba97fd27a6cdbbab2d"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/testlib/3rdparty/linux/LICENSE.txt",
+          "bytes": 18458,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/testlib/3rdparty/linux/LICENSE.txt",
+          "sha256": "ed71cfca021790f74094e9810f42e31288e7f43cf00c8d9ac8d6f904124bd815"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/src/testlib/3rdparty/valgrind/LICENSE.txt",
+          "bytes": 1667,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/src/testlib/3rdparty/valgrind/LICENSE.txt",
+          "sha256": "ec72eebd6326165156787da828caaa18386489387aefaa073c9bd40b8b2a400e"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/tests/auto/corelib/serialization/qxmlstream/LICENSE.XML-Test-Suite.txt",
+          "bytes": 2813,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/tests/auto/corelib/serialization/qxmlstream/LICENSE.XML-Test-Suite.txt",
+          "sha256": "b2ace830c68a486d548834b9a93806d064a3eb041f603ec6368034d060fdf46a"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/tests/manual/rhi/shared/imgui/fonts/LICENSE.txt",
+          "bytes": 11358,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/tests/manual/rhi/shared/imgui/fonts/LICENSE.txt",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/tests/manual/rhi/shared/imgui/imgui/LICENSE.txt",
+          "bytes": 1083,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/tests/manual/rhi/shared/imgui/imgui/LICENSE.txt",
+          "sha256": "1b64b23b817e547982a86984685f5e9337695caa542753fb6f08d502d5208e38"
+        },
+        {
+          "archive_member": "qtbase-everywhere-src-6.10.1/util/gradientgen/LICENSE.WEBGRADIENTS.txt",
+          "bytes": 1062,
+          "filename": "licenses/dependencies/native-source-notices/qtbase/util/gradientgen/LICENSE.WEBGRADIENTS.txt",
+          "sha256": "9be732e45b638c74f9c0e5248541dd54dc7e8e9a5545df96b5c4b7c9ac0c68ba"
+        }
+      ],
+      "pin_origin": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtbase-everywhere-src-6.10.1.tar.xz.sha256",
+      "sha256": "5a6226f7e23db51fdc3223121eba53f3f5447cf0cc4d6cb82a3a2df7a65d265d",
+      "status": "retained_verified",
+      "url": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtbase-everywhere-src-6.10.1.tar.xz"
+    },
+    {
+      "bytes": 9923496,
+      "component": "qtmultimedia",
+      "filename": "../delivery/sources/qtmultimedia-everywhere-src-6.10.1.tar.xz",
+      "notices": [
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/LICENSES/Apache-2.0.txt",
+          "bytes": 10398,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/LICENSES/Apache-2.0.txt",
+          "sha256": "e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/LICENSES/BSD-3-Clause.txt",
+          "bytes": 1469,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/LICENSES/BSD-3-Clause.txt",
+          "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "bytes": 22955,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/LICENSES/GPL-2.0-only.txt",
+          "bytes": 18092,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/LICENSES/GPL-2.0-only.txt",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/LICENSES/GPL-3.0-only.txt",
+          "bytes": 35147,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/LICENSES/GPL-3.0-only.txt",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/LICENSES/LGPL-3.0-only.txt",
+          "bytes": 7651,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/LICENSES/LGPL-3.0-only.txt",
+          "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "bytes": 462,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/LICENSES/MIT-0.txt",
+          "bytes": 922,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/LICENSES/MIT-0.txt",
+          "sha256": "7d307b02b2d9365030747bded6dde5763208de9758c4173526ff033f655e7fe1"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/LICENSES/MIT.txt",
+          "bytes": 1111,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/LICENSES/MIT.txt",
+          "sha256": "d040359701c01996a017d5c515678929cd1b0625e64cb86db44025fbb6cdf1fc"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/LICENSES/MPL-2.0.txt",
+          "bytes": 16727,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/LICENSES/MPL-2.0.txt",
+          "sha256": "66a3107d5ad6a058aab753eaac2047ccb2ed0e39465dd0fe5844da3e300d5172"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/LICENSES/Qt-GPL-exception-1.0.txt",
+          "bytes": 965,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/LICENSES/Qt-GPL-exception-1.0.txt",
+          "sha256": "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/src/3rdparty/dr_libs/LICENSE",
+          "bytes": 2598,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/src/3rdparty/dr_libs/LICENSE",
+          "sha256": "dd1c647e6f767f8ff4b2dfae0fed314726600a01e0cf1ef556afddd5fa96ff15"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/src/3rdparty/eigen/COPYING.BSD",
+          "bytes": 1511,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/src/3rdparty/eigen/COPYING.BSD",
+          "sha256": "85da7c29c2d2f2e6b3116b1219584cb513474cab797b3312a779be4c2181e51e"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/src/3rdparty/eigen/COPYING.MPL2",
+          "bytes": 16726,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/src/3rdparty/eigen/COPYING.MPL2",
+          "sha256": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/src/3rdparty/eigen/COPYING.README",
+          "bytes": 779,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/src/3rdparty/eigen/COPYING.README",
+          "sha256": "c83230b770f17ef1386ea1fd3681271dd98aa93646bdbfb5bff3a1b7050fff9d"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/src/3rdparty/ffmpeg/LICENSE.BSD-2-Clause.txt",
+          "bytes": 1267,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/src/3rdparty/ffmpeg/LICENSE.BSD-2-Clause.txt",
+          "sha256": "f32fb3b417a194167cfad068223fc975ba96c5960513a10f66a3c28720aec1df"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/src/3rdparty/ffmpeg/LICENSE.BSD-Source-Code.txt",
+          "bytes": 1301,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/src/3rdparty/ffmpeg/LICENSE.BSD-Source-Code.txt",
+          "sha256": "1f1b677d26ab73e159a55c3a914cf12d888e18a9d0d469fedab4aa6e5a48b1c0"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/src/3rdparty/ffmpeg/LICENSE.BSL-1.0.txt",
+          "bytes": 1338,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/src/3rdparty/ffmpeg/LICENSE.BSL-1.0.txt",
+          "sha256": "84c6ef3ea9e3254a54d0acf5d3e0c61ae011b8fef7dd6940591cf060e6380a8f"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/src/3rdparty/ffmpeg/LICENSE.IJG.txt",
+          "bytes": 4244,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/src/3rdparty/ffmpeg/LICENSE.IJG.txt",
+          "sha256": "7658542977bfdced9e1059a6c934ce4281de76d103b831007b825917dc62511a"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/src/3rdparty/ffmpeg/LICENSE.ISC.txt",
+          "bytes": 823,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/src/3rdparty/ffmpeg/LICENSE.ISC.txt",
+          "sha256": "f2ec607f67bb0dd3053b49835b02110d5cd0f8eb6da3aac4dc0b142a6b299be9"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/src/3rdparty/ffmpeg/LICENSE.LGPL-2.1-or-later.txt",
+          "bytes": 25906,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/src/3rdparty/ffmpeg/LICENSE.LGPL-2.1-or-later.txt",
+          "sha256": "1ccf09bf2f598308df4bed9cd8e9657dc5cd0973d2800318f2e241486e2edf3f"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/src/3rdparty/ffmpeg/LICENSE.MIT.txt",
+          "bytes": 1078,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/src/3rdparty/ffmpeg/LICENSE.MIT.txt",
+          "sha256": "b85dcd3e453d05982552c52b5fc9e0bdd6d23c6f8e844b984a88af32570b0cc0"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/src/3rdparty/ffmpeg/LICENSE.Zlib.txt",
+          "bytes": 838,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/src/3rdparty/ffmpeg/LICENSE.Zlib.txt",
+          "sha256": "bfb1112d49db5b1daecdfef24bd7e2f3ea0bafb33aa67aa0ab51e2bf8407c03d"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/src/3rdparty/pffft/LICENSE",
+          "bytes": 1919,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/src/3rdparty/pffft/LICENSE",
+          "sha256": "a46200592eb193853527250da098e6bb0c75424e7a2c7db8da526c4f301c3d88"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/src/3rdparty/resonance-audio/LICENSE",
+          "bytes": 11358,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/src/3rdparty/resonance-audio/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/src/3rdparty/resonance-audio/third_party/SADIE_hrtf_database/LICENSE",
+          "bytes": 9138,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/src/3rdparty/resonance-audio/third_party/SADIE_hrtf_database/LICENSE",
+          "sha256": "48b2d5072817ba4cf7c2ee7af788434d001f43d36ef05e0ce5b76d7cf7262b50"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/src/3rdparty/signalsmith-stretch/LICENSE.txt",
+          "bytes": 1093,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/src/3rdparty/signalsmith-stretch/LICENSE.txt",
+          "sha256": "ee2ef82481ffb445ecdd4b3a4c1f82c0cddb2da8fe39d8e8dc384fffb3e7f06f"
+        },
+        {
+          "archive_member": "qtmultimedia-everywhere-src-6.10.1/src/3rdparty/signalsmith-stretch/dsp/LICENSE.txt",
+          "bytes": 1093,
+          "filename": "licenses/dependencies/native-source-notices/qtmultimedia/src/3rdparty/signalsmith-stretch/dsp/LICENSE.txt",
+          "sha256": "8b7cb3437bcbe89c4bd5c51da3c1a67f71fa7e9026a89670e9e499189225aff8"
+        }
+      ],
+      "pin_origin": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtmultimedia-everywhere-src-6.10.1.tar.xz.sha256",
+      "sha256": "f7a4f9bc2840d4f0f9f7329f0dcb3d3500c54177b8e368091a3727c7320e67b8",
+      "status": "retained_verified",
+      "url": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtmultimedia-everywhere-src-6.10.1.tar.xz"
+    },
+    {
+      "bytes": 37552260,
+      "component": "qtdeclarative",
+      "filename": "../delivery/sources/qtdeclarative-everywhere-src-6.10.1.tar.xz",
+      "notices": [
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/LICENSES/Apache-2.0.txt",
+          "bytes": 10398,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/LICENSES/Apache-2.0.txt",
+          "sha256": "e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/LICENSES/BSD-2-Clause.txt",
+          "bytes": 1276,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/LICENSES/BSD-2-Clause.txt",
+          "sha256": "8fda146749ca071ac9cdce2e24d25444676ea48d1f9dccc2b7c15c054b717db8"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/LICENSES/BSD-3-Clause.txt",
+          "bytes": 1469,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/LICENSES/BSD-3-Clause.txt",
+          "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/LICENSES/CC-BY-3.0.txt",
+          "bytes": 19467,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/LICENSES/CC-BY-3.0.txt",
+          "sha256": "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/LICENSES/CC0-1.0.txt",
+          "bytes": 7048,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/LICENSES/CC0-1.0.txt",
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "bytes": 22955,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/LICENSES/GPL-2.0-only.txt",
+          "bytes": 18092,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/LICENSES/GPL-2.0-only.txt",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/LICENSES/GPL-3.0-only.txt",
+          "bytes": 35147,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/LICENSES/GPL-3.0-only.txt",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/LICENSES/LGPL-3.0-only.txt",
+          "bytes": 7651,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/LICENSES/LGPL-3.0-only.txt",
+          "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "bytes": 462,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/LICENSES/MIT.txt",
+          "bytes": 1111,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/LICENSES/MIT.txt",
+          "sha256": "d040359701c01996a017d5c515678929cd1b0625e64cb86db44025fbb6cdf1fc"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/LICENSES/OFL-1.1.txt",
+          "bytes": 4599,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/LICENSES/OFL-1.1.txt",
+          "sha256": "1d361a8f8e8ce6e68457dcd93fb56e162e6baa3bbb7e7573a290d44399f6b57e"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/LICENSES/Qt-GPL-exception-1.0.txt",
+          "bytes": 965,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/LICENSES/Qt-GPL-exception-1.0.txt",
+          "sha256": "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/LICENSES/Unlicense.txt",
+          "bytes": 1148,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/LICENSES/Unlicense.txt",
+          "sha256": "ffc5ee3c1dca43a6aa11ec05d67358dadc66bcf47e0196823ea754c8dfdb1229"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/src/3rdparty/masm/LICENSE",
+          "bytes": 1260,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/src/3rdparty/masm/LICENSE",
+          "sha256": "9ba0c20a2972274f27e975d79ed3582e322d6891338266a52e2d3a9417fc0a72"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/src/3rdparty/yoga/LICENSE",
+          "bytes": 1086,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/src/3rdparty/yoga/LICENSE",
+          "sha256": "52412d7bc7ce4157ea628bbaacb8829e0a9cb3c58f57f99176126bc8cf2bfc85"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/src/quickcontrols/material/LICENSE.ANGULARJS.txt",
+          "bytes": 1082,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/src/quickcontrols/material/LICENSE.ANGULARJS.txt",
+          "sha256": "a1c1daa9eec4db907907c0ccc42a4843bb996410f888b972a39fe152e829bc3d"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/tests/auto/qml/ecmascripttests/test262/LICENSE",
+          "bytes": 2299,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/tests/auto/qml/ecmascripttests/test262/LICENSE",
+          "sha256": "f9215fd81c507c12df8732c7450b1e09f8a5cbf5daa14cd7081f8aec70012c7f"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/tests/auto/qml/ecmascripttests/test262/tools/lint/lib/checks/license.py",
+          "bytes": 1274,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/tests/auto/qml/ecmascripttests/test262/tools/lint/lib/checks/license.py",
+          "sha256": "248999e80e164687cfac0eec81a90219fbe4d1b9734591ffad93e78a1c4921a9"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_alternate_1.js",
+          "bytes": 261,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_alternate_1.js",
+          "sha256": "f4b7221aae5134f1c49632613db250301e0d7271ab12895928199dfe73e02f09"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_alternate_2.js",
+          "bytes": 218,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_alternate_2.js",
+          "sha256": "af4f46725cfe6cee6972f8c8d4ba4d84252080c42a64ed66fa860eb40a0813f8"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_alternate_3.js",
+          "bytes": 264,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_alternate_3.js",
+          "sha256": "c7b176ba691589cea57f3d9a545ccfdd3387d5617b328f44bb2e61ec787f3442"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_alternate_4,js",
+          "bytes": 297,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_alternate_4,js",
+          "sha256": "a5c82b67ba59e65b8a85a2579cdf3102f0f051c3d99c9cd76472546198d3a624"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_alternate_5.js",
+          "bytes": 263,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_alternate_5.js",
+          "sha256": "93d76f5deee3747c0988eaa6be85aa61534420f2c9959b29137bf6feec7e3e0c"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_generated.js",
+          "bytes": 274,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_generated.js",
+          "sha256": "022a0c4f83a6183c81e40428489ca89b8bd65b07b44d4efa0a9fe83bf1cf4e29"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_invalid_year.js",
+          "bytes": 298,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_invalid_year.js",
+          "sha256": "2154ddc1ae2e3aecfb5a00247194223fcfd82dc6edab0677bf7a9e7607be08f5"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_missing.js",
+          "bytes": 170,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/tests/auto/qml/ecmascripttests/test262/tools/lint/test/fixtures/license_missing.js",
+          "sha256": "414897f2daa1eb14a05da2d5282ca85b526712ec5ae06070afb9524ba83fb510"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/tests/manual/painterpathquickshape/LICENSE.OFL.txt",
+          "bytes": 4376,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/tests/manual/painterpathquickshape/LICENSE.OFL.txt",
+          "sha256": "2d70f3c8e67111788366fa85b4c0bf42de29ea6653198ba65f4fe0fd22f5dcad"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/tests/manual/quickcontrols/swipetoremove/fonts/LICENSE.txt",
+          "bytes": 206,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/tests/manual/quickcontrols/swipetoremove/fonts/LICENSE.txt",
+          "sha256": "92a70e3777d010b863fb4519a7d474a9b29383de58e7898d7b77c1e3295acb7c"
+        },
+        {
+          "archive_member": "qtdeclarative-everywhere-src-6.10.1/tests/manual/quickcontrols/testbench/fonts/LICENSE.txt",
+          "bytes": 180,
+          "filename": "licenses/dependencies/native-source-notices/qtdeclarative/tests/manual/quickcontrols/testbench/fonts/LICENSE.txt",
+          "sha256": "e882ddf66dd8808b5dc6b8e4eebd80696b3f7064ff2edeae2ea7db2fedffeb7f"
+        }
+      ],
+      "pin_origin": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtdeclarative-everywhere-src-6.10.1.tar.xz.sha256",
+      "sha256": "4fb4efb894e0b96288543505d69794d684bcfbe4940ce181d3e6817bda54843e",
+      "status": "retained_verified",
+      "url": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtdeclarative-everywhere-src-6.10.1.tar.xz"
+    },
+    {
+      "bytes": 2613980,
+      "component": "qtsvg",
+      "filename": "../delivery/sources/qtsvg-everywhere-src-6.10.1.tar.xz",
+      "notices": [
+        {
+          "archive_member": "qtsvg-everywhere-src-6.10.1/LICENSES/BSD-3-Clause.txt",
+          "bytes": 1469,
+          "filename": "licenses/dependencies/native-source-notices/qtsvg/LICENSES/BSD-3-Clause.txt",
+          "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+        },
+        {
+          "archive_member": "qtsvg-everywhere-src-6.10.1/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "bytes": 22955,
+          "filename": "licenses/dependencies/native-source-notices/qtsvg/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+        },
+        {
+          "archive_member": "qtsvg-everywhere-src-6.10.1/LICENSES/GPL-2.0-only.txt",
+          "bytes": 18092,
+          "filename": "licenses/dependencies/native-source-notices/qtsvg/LICENSES/GPL-2.0-only.txt",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "archive_member": "qtsvg-everywhere-src-6.10.1/LICENSES/GPL-3.0-only.txt",
+          "bytes": 35147,
+          "filename": "licenses/dependencies/native-source-notices/qtsvg/LICENSES/GPL-3.0-only.txt",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "archive_member": "qtsvg-everywhere-src-6.10.1/LICENSES/HPND-sell-variant.txt",
+          "bytes": 1185,
+          "filename": "licenses/dependencies/native-source-notices/qtsvg/LICENSES/HPND-sell-variant.txt",
+          "sha256": "3a946598a9f674d44df764279ca0b85b5d6faba08f3bc75d8e0fcf6cd729a9bd"
+        },
+        {
+          "archive_member": "qtsvg-everywhere-src-6.10.1/LICENSES/LGPL-3.0-only.txt",
+          "bytes": 7651,
+          "filename": "licenses/dependencies/native-source-notices/qtsvg/LICENSES/LGPL-3.0-only.txt",
+          "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+        },
+        {
+          "archive_member": "qtsvg-everywhere-src-6.10.1/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "bytes": 462,
+          "filename": "licenses/dependencies/native-source-notices/qtsvg/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+        },
+        {
+          "archive_member": "qtsvg-everywhere-src-6.10.1/src/svg/LICENSE.XSVG.txt",
+          "bytes": 1185,
+          "filename": "licenses/dependencies/native-source-notices/qtsvg/src/svg/LICENSE.XSVG.txt",
+          "sha256": "3a946598a9f674d44df764279ca0b85b5d6faba08f3bc75d8e0fcf6cd729a9bd"
+        },
+        {
+          "archive_member": "qtsvg-everywhere-src-6.10.1/tests/baseline/data/svg_12_testsuite/LICENSE.txt",
+          "bytes": 948,
+          "filename": "licenses/dependencies/native-source-notices/qtsvg/tests/baseline/data/svg_12_testsuite/LICENSE.txt",
+          "sha256": "635f33fbb460f1731dad45d79dbf2301255f63296d77a064c000f92e2cc79173"
+        }
+      ],
+      "pin_origin": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtsvg-everywhere-src-6.10.1.tar.xz.sha256",
+      "sha256": "c02f355a58f3bbcf404a628bf488b6aeb2d84a94c269afdb86f6e529343ab01f",
+      "status": "retained_verified",
+      "url": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtsvg-everywhere-src-6.10.1.tar.xz"
+    },
+    {
+      "bytes": 1152220,
+      "component": "qtshadertools",
+      "filename": "../delivery/sources/qtshadertools-everywhere-src-6.10.1.tar.xz",
+      "notices": [
+        {
+          "archive_member": "qtshadertools-everywhere-src-6.10.1/LICENSES/AML-glslang.txt",
+          "bytes": 2373,
+          "filename": "licenses/dependencies/native-source-notices/qtshadertools/LICENSES/AML-glslang.txt",
+          "sha256": "b5545d31e12c303e8ee9a0cc203d0a2a8d6e02729dd450d4cda5f8ff0e1193d0"
+        },
+        {
+          "archive_member": "qtshadertools-everywhere-src-6.10.1/LICENSES/Apache-2.0.txt",
+          "bytes": 10280,
+          "filename": "licenses/dependencies/native-source-notices/qtshadertools/LICENSES/Apache-2.0.txt",
+          "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+        },
+        {
+          "archive_member": "qtshadertools-everywhere-src-6.10.1/LICENSES/BSD-3-Clause.txt",
+          "bytes": 1469,
+          "filename": "licenses/dependencies/native-source-notices/qtshadertools/LICENSES/BSD-3-Clause.txt",
+          "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+        },
+        {
+          "archive_member": "qtshadertools-everywhere-src-6.10.1/LICENSES/Bison-exception-2.2.txt",
+          "bytes": 673,
+          "filename": "licenses/dependencies/native-source-notices/qtshadertools/LICENSES/Bison-exception-2.2.txt",
+          "sha256": "193ff9d6e52b80b654fa9402ff351fd1f9f855381f31062a5b7400fd82409b29"
+        },
+        {
+          "archive_member": "qtshadertools-everywhere-src-6.10.1/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "bytes": 22955,
+          "filename": "licenses/dependencies/native-source-notices/qtshadertools/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+        },
+        {
+          "archive_member": "qtshadertools-everywhere-src-6.10.1/LICENSES/GPL-2.0-only.txt",
+          "bytes": 18092,
+          "filename": "licenses/dependencies/native-source-notices/qtshadertools/LICENSES/GPL-2.0-only.txt",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "archive_member": "qtshadertools-everywhere-src-6.10.1/LICENSES/GPL-3.0-only.txt",
+          "bytes": 35147,
+          "filename": "licenses/dependencies/native-source-notices/qtshadertools/LICENSES/GPL-3.0-only.txt",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "archive_member": "qtshadertools-everywhere-src-6.10.1/LICENSES/GPL-3.0-or-later.txt",
+          "bytes": 32184,
+          "filename": "licenses/dependencies/native-source-notices/qtshadertools/LICENSES/GPL-3.0-or-later.txt",
+          "sha256": "1a52218b744fa3a722df8d0477a2041571ec2cecdb9906cf1f626fc1a2cf0d6f"
+        },
+        {
+          "archive_member": "qtshadertools-everywhere-src-6.10.1/LICENSES/LGPL-3.0-only.txt",
+          "bytes": 7651,
+          "filename": "licenses/dependencies/native-source-notices/qtshadertools/LICENSES/LGPL-3.0-only.txt",
+          "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+        },
+        {
+          "archive_member": "qtshadertools-everywhere-src-6.10.1/LICENSES/LicenseRef-MIT-Khronos-old.txt",
+          "bytes": 1305,
+          "filename": "licenses/dependencies/native-source-notices/qtshadertools/LICENSES/LicenseRef-MIT-Khronos-old.txt",
+          "sha256": "fbeaca472f4f70e276dd1106ca5097435967a22ad6c1d8200aef7ad9f70aaf3f"
+        },
+        {
+          "archive_member": "qtshadertools-everywhere-src-6.10.1/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "bytes": 462,
+          "filename": "licenses/dependencies/native-source-notices/qtshadertools/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+        },
+        {
+          "archive_member": "qtshadertools-everywhere-src-6.10.1/LICENSES/MIT.txt",
+          "bytes": 1111,
+          "filename": "licenses/dependencies/native-source-notices/qtshadertools/LICENSES/MIT.txt",
+          "sha256": "d040359701c01996a017d5c515678929cd1b0625e64cb86db44025fbb6cdf1fc"
+        },
+        {
+          "archive_member": "qtshadertools-everywhere-src-6.10.1/LICENSES/Qt-GPL-exception-1.0.txt",
+          "bytes": 965,
+          "filename": "licenses/dependencies/native-source-notices/qtshadertools/LICENSES/Qt-GPL-exception-1.0.txt",
+          "sha256": "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2"
+        },
+        {
+          "archive_member": "qtshadertools-everywhere-src-6.10.1/src/3rdparty/SPIRV-Cross/COPYRIGHT.txt",
+          "bytes": 243,
+          "filename": "licenses/dependencies/native-source-notices/qtshadertools/src/3rdparty/SPIRV-Cross/COPYRIGHT.txt",
+          "sha256": "afe3458e2431963def8b2c1520d342566725a07b46344aa34c5d327531bf2873"
+        },
+        {
+          "archive_member": "qtshadertools-everywhere-src-6.10.1/src/3rdparty/SPIRV-Cross/LICENSE",
+          "bytes": 11358,
+          "filename": "licenses/dependencies/native-source-notices/qtshadertools/src/3rdparty/SPIRV-Cross/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "archive_member": "qtshadertools-everywhere-src-6.10.1/src/3rdparty/glslang/COPYRIGHT.txt",
+          "bytes": 314,
+          "filename": "licenses/dependencies/native-source-notices/qtshadertools/src/3rdparty/glslang/COPYRIGHT.txt",
+          "sha256": "7a0986b241205c038dcea76b343dd9b7030a424b644a7d59585200824831dae8"
+        },
+        {
+          "archive_member": "qtshadertools-everywhere-src-6.10.1/src/3rdparty/glslang/LICENSE.txt",
+          "bytes": 54705,
+          "filename": "licenses/dependencies/native-source-notices/qtshadertools/src/3rdparty/glslang/LICENSE.txt",
+          "sha256": "adb783e734e906d1f46db5df29991dbde84bdb0ceab502ac2febb44fe3c2b5f4"
+        }
+      ],
+      "pin_origin": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtshadertools-everywhere-src-6.10.1.tar.xz.sha256",
+      "sha256": "b67894a63352b53dad0d46f5300c62b8cd6783db575492d6b25d4fdc9af55bb6",
+      "status": "retained_verified",
+      "url": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtshadertools-everywhere-src-6.10.1.tar.xz"
+    },
+    {
+      "bytes": 2032448,
+      "component": "qtimageformats",
+      "filename": "../delivery/sources/qtimageformats-everywhere-src-6.10.1.tar.xz",
+      "notices": [
+        {
+          "archive_member": "qtimageformats-everywhere-src-6.10.1/LICENSES/BSD-3-Clause.txt",
+          "bytes": 1469,
+          "filename": "licenses/dependencies/native-source-notices/qtimageformats/LICENSES/BSD-3-Clause.txt",
+          "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+        },
+        {
+          "archive_member": "qtimageformats-everywhere-src-6.10.1/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "bytes": 22955,
+          "filename": "licenses/dependencies/native-source-notices/qtimageformats/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+        },
+        {
+          "archive_member": "qtimageformats-everywhere-src-6.10.1/LICENSES/GPL-2.0-only.txt",
+          "bytes": 18092,
+          "filename": "licenses/dependencies/native-source-notices/qtimageformats/LICENSES/GPL-2.0-only.txt",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "archive_member": "qtimageformats-everywhere-src-6.10.1/LICENSES/GPL-3.0-only.txt",
+          "bytes": 35147,
+          "filename": "licenses/dependencies/native-source-notices/qtimageformats/LICENSES/GPL-3.0-only.txt",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "archive_member": "qtimageformats-everywhere-src-6.10.1/LICENSES/LGPL-3.0-only.txt",
+          "bytes": 7651,
+          "filename": "licenses/dependencies/native-source-notices/qtimageformats/LICENSES/LGPL-3.0-only.txt",
+          "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+        },
+        {
+          "archive_member": "qtimageformats-everywhere-src-6.10.1/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "bytes": 462,
+          "filename": "licenses/dependencies/native-source-notices/qtimageformats/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+        },
+        {
+          "archive_member": "qtimageformats-everywhere-src-6.10.1/LICENSES/libtiff.txt",
+          "bytes": 1146,
+          "filename": "licenses/dependencies/native-source-notices/qtimageformats/LICENSES/libtiff.txt",
+          "sha256": "fbd6fed7938541d2c809c0826225fc85e551fdbfa8732b10f0c87e0847acafd7"
+        },
+        {
+          "archive_member": "qtimageformats-everywhere-src-6.10.1/src/3rdparty/libtiff/COPYRIGHT",
+          "bytes": 1146,
+          "filename": "licenses/dependencies/native-source-notices/qtimageformats/src/3rdparty/libtiff/COPYRIGHT",
+          "sha256": "fbd6fed7938541d2c809c0826225fc85e551fdbfa8732b10f0c87e0847acafd7"
+        },
+        {
+          "archive_member": "qtimageformats-everywhere-src-6.10.1/src/3rdparty/libwebp/COPYING",
+          "bytes": 1496,
+          "filename": "licenses/dependencies/native-source-notices/qtimageformats/src/3rdparty/libwebp/COPYING",
+          "sha256": "5aec868f669e384a22372a4e8a1a6cd7d44c64cd451f960ca69cc170d1e13acf"
+        }
+      ],
+      "pin_origin": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtimageformats-everywhere-src-6.10.1.tar.xz.sha256",
+      "sha256": "498eabdf2381db96f808942b3e3c765f6360fe6c0e9961f0a45ff7a4c68d7a72",
+      "status": "retained_verified",
+      "url": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtimageformats-everywhere-src-6.10.1.tar.xz"
+    },
+    {
+      "bytes": 901632,
+      "component": "qtwayland",
+      "filename": "../delivery/sources/qtwayland-everywhere-src-6.10.1.tar.xz",
+      "notices": [
+        {
+          "archive_member": "qtwayland-everywhere-src-6.10.1/LICENSES/BSD-3-Clause.txt",
+          "bytes": 1469,
+          "filename": "licenses/dependencies/native-source-notices/qtwayland/LICENSES/BSD-3-Clause.txt",
+          "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+        },
+        {
+          "archive_member": "qtwayland-everywhere-src-6.10.1/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "bytes": 22955,
+          "filename": "licenses/dependencies/native-source-notices/qtwayland/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+        },
+        {
+          "archive_member": "qtwayland-everywhere-src-6.10.1/LICENSES/GPL-2.0-only.txt",
+          "bytes": 18092,
+          "filename": "licenses/dependencies/native-source-notices/qtwayland/LICENSES/GPL-2.0-only.txt",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "archive_member": "qtwayland-everywhere-src-6.10.1/LICENSES/GPL-3.0-only.txt",
+          "bytes": 35147,
+          "filename": "licenses/dependencies/native-source-notices/qtwayland/LICENSES/GPL-3.0-only.txt",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "archive_member": "qtwayland-everywhere-src-6.10.1/LICENSES/LGPL-3.0-only.txt",
+          "bytes": 7651,
+          "filename": "licenses/dependencies/native-source-notices/qtwayland/LICENSES/LGPL-3.0-only.txt",
+          "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+        },
+        {
+          "archive_member": "qtwayland-everywhere-src-6.10.1/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "bytes": 462,
+          "filename": "licenses/dependencies/native-source-notices/qtwayland/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+        },
+        {
+          "archive_member": "qtwayland-everywhere-src-6.10.1/LICENSES/MIT.txt",
+          "bytes": 1111,
+          "filename": "licenses/dependencies/native-source-notices/qtwayland/LICENSES/MIT.txt",
+          "sha256": "d040359701c01996a017d5c515678929cd1b0625e64cb86db44025fbb6cdf1fc"
+        },
+        {
+          "archive_member": "qtwayland-everywhere-src-6.10.1/LICENSES/Qt-GPL-exception-1.0.txt",
+          "bytes": 965,
+          "filename": "licenses/dependencies/native-source-notices/qtwayland/LICENSES/Qt-GPL-exception-1.0.txt",
+          "sha256": "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2"
+        }
+      ],
+      "pin_origin": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtwayland-everywhere-src-6.10.1.tar.xz.sha256",
+      "sha256": "49bf6db800227a6b2c971f4c5d03dd1e81297e7ffb296ce4a96437304f27cb13",
+      "status": "retained_verified",
+      "url": "https://download.qt.io/official_releases/qt/6.10/6.10.1/submodules/qtwayland-everywhere-src-6.10.1.tar.xz"
+    },
+    {
+      "bytes": 20693436,
+      "commit": "42be1cc7d9973b7da44c048981001b823b329704",
+      "component": "pyside-shiboken",
+      "filename": "../delivery/sources/pyside-setup-42be1cc7d9973b7da44c048981001b823b329704.tar.gz",
+      "notices": [
+        {
+          "archive_member": "pyside-pyside-setup-42be1cc7d9973b7da44c048981001b823b329704/LICENSES/Apache-2.0.txt",
+          "bytes": 10398,
+          "filename": "licenses/dependencies/native-source-notices/pyside-shiboken/LICENSES/Apache-2.0.txt",
+          "sha256": "e3ba223bb1423f0aad8c3dfce0fe3148db48926d41e6fbc3afbbf5ff9e1c89cb"
+        },
+        {
+          "archive_member": "pyside-pyside-setup-42be1cc7d9973b7da44c048981001b823b329704/LICENSES/BSD-3-Clause.txt",
+          "bytes": 1469,
+          "filename": "licenses/dependencies/native-source-notices/pyside-shiboken/LICENSES/BSD-3-Clause.txt",
+          "sha256": "9f0490f18656c6f2435bd14f603ef0c96434d1825615363dce43abb42ed1dcce"
+        },
+        {
+          "archive_member": "pyside-pyside-setup-42be1cc7d9973b7da44c048981001b823b329704/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "bytes": 22955,
+          "filename": "licenses/dependencies/native-source-notices/pyside-shiboken/LICENSES/GFDL-1.3-no-invariants-only.txt",
+          "sha256": "110535522396708cea37c72a802c5e7e81391139f5f7985631c93ef242b206a4"
+        },
+        {
+          "archive_member": "pyside-pyside-setup-42be1cc7d9973b7da44c048981001b823b329704/LICENSES/GPL-2.0-only.txt",
+          "bytes": 18092,
+          "filename": "licenses/dependencies/native-source-notices/pyside-shiboken/LICENSES/GPL-2.0-only.txt",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "archive_member": "pyside-pyside-setup-42be1cc7d9973b7da44c048981001b823b329704/LICENSES/GPL-3.0-only.txt",
+          "bytes": 35147,
+          "filename": "licenses/dependencies/native-source-notices/pyside-shiboken/LICENSES/GPL-3.0-only.txt",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "archive_member": "pyside-pyside-setup-42be1cc7d9973b7da44c048981001b823b329704/LICENSES/LGPL-3.0-only.txt",
+          "bytes": 7651,
+          "filename": "licenses/dependencies/native-source-notices/pyside-shiboken/LICENSES/LGPL-3.0-only.txt",
+          "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+        },
+        {
+          "archive_member": "pyside-pyside-setup-42be1cc7d9973b7da44c048981001b823b329704/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "bytes": 462,
+          "filename": "licenses/dependencies/native-source-notices/pyside-shiboken/LICENSES/LicenseRef-Qt-Commercial.txt",
+          "sha256": "9b1f50aae6267f9d5e0ceb6775ee86450262c25ec7c0573e151fe5d3f18a4700"
+        },
+        {
+          "archive_member": "pyside-pyside-setup-42be1cc7d9973b7da44c048981001b823b329704/LICENSES/Qt-GPL-exception-1.0.txt",
+          "bytes": 965,
+          "filename": "licenses/dependencies/native-source-notices/pyside-shiboken/LICENSES/Qt-GPL-exception-1.0.txt",
+          "sha256": "40678d338ce53cd93f8b22b281a2ecbcaa3ee65ce60b25ffb0c462b0530846b2"
+        },
+        {
+          "archive_member": "pyside-pyside-setup-42be1cc7d9973b7da44c048981001b823b329704/examples/datavisualization/graphgallery/data/license.txt",
+          "bytes": 3502,
+          "filename": "licenses/dependencies/native-source-notices/pyside-shiboken/examples/datavisualization/graphgallery/data/license.txt",
+          "sha256": "fb5cbaf2315c9d953bd067b53c8359c6b0e420c05622f85bdb8802872bdf1d72"
+        },
+        {
+          "archive_member": "pyside-pyside-setup-42be1cc7d9973b7da44c048981001b823b329704/examples/graphs/3d/widgetgraphgallery/data/license.txt",
+          "bytes": 3502,
+          "filename": "licenses/dependencies/native-source-notices/pyside-shiboken/examples/graphs/3d/widgetgraphgallery/data/license.txt",
+          "sha256": "fb5cbaf2315c9d953bd067b53c8359c6b0e420c05622f85bdb8802872bdf1d72"
+        },
+        {
+          "archive_member": "pyside-pyside-setup-42be1cc7d9973b7da44c048981001b823b329704/examples/webenginequick/nanobrowser/icons/3rdparty/COPYING",
+          "bytes": 75,
+          "filename": "licenses/dependencies/native-source-notices/pyside-shiboken/examples/webenginequick/nanobrowser/icons/3rdparty/COPYING",
+          "sha256": "4f740497cf8ad0e564de90d3416a06c3d6b1d69d6883fe539925e3353d68a466"
+        },
+        {
+          "archive_member": "pyside-pyside-setup-42be1cc7d9973b7da44c048981001b823b329704/examples/webenginewidgets/simplebrowser/data/3rdparty/COPYING",
+          "bytes": 75,
+          "filename": "licenses/dependencies/native-source-notices/pyside-shiboken/examples/webenginewidgets/simplebrowser/data/3rdparty/COPYING",
+          "sha256": "4f740497cf8ad0e564de90d3416a06c3d6b1d69d6883fe539925e3353d68a466"
+        },
+        {
+          "archive_member": "pyside-pyside-setup-42be1cc7d9973b7da44c048981001b823b329704/sources/pyside6/COPYING",
+          "bytes": 26428,
+          "filename": "licenses/dependencies/native-source-notices/pyside-shiboken/sources/pyside6/COPYING",
+          "sha256": "3700b1c56fae3813dfaaef1cba101b6ec108167f36b19f4b2cc8824cc829aa2b"
+        },
+        {
+          "archive_member": "pyside-pyside-setup-42be1cc7d9973b7da44c048981001b823b329704/sources/shiboken6/ApiExtractor/COPYING",
+          "bytes": 18086,
+          "filename": "licenses/dependencies/native-source-notices/pyside-shiboken/sources/shiboken6/ApiExtractor/COPYING",
+          "sha256": "9bf82b3636570e28118ee558ddab479b8f183d3e20327b7685a7479df52d6493"
+        },
+        {
+          "archive_member": "pyside-pyside-setup-42be1cc7d9973b7da44c048981001b823b329704/sources/shiboken6/COPYING",
+          "bytes": 18086,
+          "filename": "licenses/dependencies/native-source-notices/pyside-shiboken/sources/shiboken6/COPYING",
+          "sha256": "9bf82b3636570e28118ee558ddab479b8f183d3e20327b7685a7479df52d6493"
+        },
+        {
+          "archive_member": "pyside-pyside-setup-42be1cc7d9973b7da44c048981001b823b329704/sources/shiboken6/COPYING.libsample",
+          "bytes": 26427,
+          "filename": "licenses/dependencies/native-source-notices/pyside-shiboken/sources/shiboken6/COPYING.libsample",
+          "sha256": "902847d35abac99283b01c6bdd6f358d361de6bb1473c931756af8d68b890b2b"
+        },
+        {
+          "archive_member": "pyside-pyside-setup-42be1cc7d9973b7da44c048981001b823b329704/sources/shiboken6/COPYING.libshiboken",
+          "bytes": 26427,
+          "filename": "licenses/dependencies/native-source-notices/pyside-shiboken/sources/shiboken6/COPYING.libshiboken",
+          "sha256": "902847d35abac99283b01c6bdd6f358d361de6bb1473c931756af8d68b890b2b"
+        },
+        {
+          "archive_member": "pyside-pyside-setup-42be1cc7d9973b7da44c048981001b823b329704/tools/license_check.py",
+          "bytes": 938,
+          "filename": "licenses/dependencies/native-source-notices/pyside-shiboken/tools/license_check.py",
+          "sha256": "60a8f466a365c20acaf3e5947f3db596956e4a8ccac951d3143b09c385228fbb"
+        }
+      ],
+      "pin_origin": "PySide/Shiboken v6.10.1 exact source commit",
+      "sha256": "f5a842af30f6582d5166b68130afe6841cf0f26c48a411803cde2f9e5464a9d4",
+      "status": "retained_verified",
+      "url": "https://codeload.github.com/qtproject/pyside-pyside-setup/tar.gz/42be1cc7d9973b7da44c048981001b823b329704"
+    },
+    {
+      "bytes": 11030368,
+      "component": "qt-ffmpeg",
+      "filename": "../delivery/sources/ffmpeg-7.1.2.tar.xz",
+      "notices": [
+        {
+          "archive_member": "ffmpeg-7.1.2/COPYING.LGPLv2.1",
+          "bytes": 26526,
+          "filename": "licenses/dependencies/native-source-notices/qt-ffmpeg/COPYING.LGPLv2.1",
+          "sha256": "b634ab5640e258563c536e658cad87080553df6f34f62269a21d554844e58bfe"
+        },
+        {
+          "archive_member": "ffmpeg-7.1.2/COPYING.GPLv2",
+          "bytes": 18092,
+          "filename": "licenses/dependencies/native-source-notices/qt-ffmpeg/COPYING.GPLv2",
+          "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+        },
+        {
+          "archive_member": "ffmpeg-7.1.2/COPYING.LGPLv3",
+          "bytes": 7651,
+          "filename": "licenses/dependencies/native-source-notices/qt-ffmpeg/COPYING.LGPLv3",
+          "sha256": "da7eabb7bafdf7d3ae5e9f223aa5bdc1eece45ac569dc21b3b037520b4464768"
+        },
+        {
+          "archive_member": "ffmpeg-7.1.2/COPYING.GPLv3",
+          "bytes": 35147,
+          "filename": "licenses/dependencies/native-source-notices/qt-ffmpeg/COPYING.GPLv3",
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        },
+        {
+          "archive_member": "ffmpeg-7.1.2/LICENSE.md",
+          "bytes": 4376,
+          "filename": "licenses/dependencies/native-source-notices/qt-ffmpeg/LICENSE.md",
+          "sha256": "cb48bf09a11f5fb576cddb0431c8f5ed0a60157a9ec942adffc13907cbe083f2"
+        }
+      ],
+      "pin_origin": "Version string inside installed Qt FFmpeg binary; checksum recorded after retrieval",
+      "sha256": "089bc60fb59d6aecc5d994ff530fd0dcb3ee39aa55867849a2bbc4e555f9c304",
+      "status": "retained_verified",
+      "url": "https://ffmpeg.org/releases/ffmpeg-7.1.2.tar.xz"
+    }
+  ]
+}

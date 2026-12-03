@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "id": "nomos-uni-span-multijpg-2x-fp32-opset17",
+  "name": "2x NomosUni SPAN multijpg (Philip Hofmann)",
+  "scale": 2,
+  "input_size": 128,
+  "halo": 32,
+  "model_filename": "model.onnx",
+  "input_layout": "NCHW",
+  "input_color": "RGB",
+  "input_range": [
+    0,
+    1
+  ],
+  "dtype": "float32",
+  "temporal": false,
+  "runtime_network_required": false,
+  "quality_status": "Candidate baseline; strongest-model, Topaz parity, and Apple Silicon performance are unverified.",
+  "modifications": "No graph or weight changes. Original ONNX asset renamed model.onnx for packaging.",
+  "license": "CC-BY-4.0",
+  "architecture_license": "Apache-2.0",
+  "attribution": "2xNomosUni_span_multijpg by Philip Hofmann (Helaman), licensed CC BY 4.0. SPAN architecture by Cheng Wan, Hongyuan Yu and collaborators, Apache-2.0.",
+  "artifacts": [
+    {
+      "filename": "model.onnx",
+      "sha256": "4c088922fcb40584a95a1b98009e3042a61ada46f237a9e72e8a2ed127832004",
+      "bytes": 1655053
+    }
+  ],
+  "license_files": [
+    "licenses/model-nomos-2x-weight-grant.txt",
+    "licenses/model-nomos-cc-by-4.0.txt",
+    "licenses/model-nomos-span-architecture-apache-2.0.txt"
+  ],
+  "sources": [
+    {
+      "filename": "licenses/model-nomos-cc-by-4.0.txt",
+      "url": "https://raw.githubusercontent.com/spdx/license-list-data/cc4fe1ac462bd3ad3c81a07234baf7d9541ee871/text/CC-BY-4.0.txt",
+      "sha256": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
+      "bytes": 17023
+    },
+    {
+      "filename": "licenses/model-nomos-span-architecture-apache-2.0.txt",
+      "url": "https://raw.githubusercontent.com/hongyuanyu/SPAN/c77a5917759f09e66fbc7124220c5afc5ee221e5/LICENSE.txt",
+      "sha256": "5447872f21ddc29dc0dc060d5c885513c01c904e9da9931bba69898a6fb4d415",
+      "bytes": 11350
+    },
+    {
+      "filename": "licenses/model-nomos-2x-weight-grant.txt",
+      "url": "https://github.com/Phhofm/models/releases/tag/2xNomosUni_span_multijpg",
+      "sha256": "91d5e458eae80995f5e6711252acca307fc9a893662f34003697b75de2e3522c",
+      "bytes": 650,
+      "capture_method": "Release body text, HTML removed, whitespace normalized; exact author license declaration retained."
+    }
+  ],
+  "source": {
+    "url": "https://github.com/Phhofm/models/releases/download/2xNomosUni_span_multijpg/2xNomosUni_span_multijpg_fp32_opset17.onnx",
+    "release": "2xNomosUni_span_multijpg",
+    "tag_commit": "c664eb51194ec40fc9f4e258f0980681178e85c2",
+    "sha256": "4c088922fcb40584a95a1b98009e3042a61ada46f237a9e72e8a2ed127832004",
+    "bytes": 1655053
+  },
+  "input_name": "input",
+  "output_name": "output",
+  "onnx_io": {
+    "inputs": [
+      {
+        "name": "input",
+        "shape": [
+          "batch_size",
+          3,
+          "height",
+          "width"
+        ],
+        "onnx_element_type": 1
+      }
+    ],
+    "outputs": [
+      {
+        "name": "output",
+        "shape": [
+          "batch_size",
+          3,
+          "height",
+          "width"
+        ],
+        "onnx_element_type": 1
+      }
+    ]
+  },
+  "dynamic_input": true
+}

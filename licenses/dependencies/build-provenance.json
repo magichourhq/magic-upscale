@@ -1,0 +1,87 @@
+{
+  "numpy": {
+    "dependency_recipe_commit": "510428188c2a87260a0593796af9ce425f86ad8e",
+    "dependency_wheel": {
+      "bytes": 8051874,
+      "filename": "scipy_openblas64-0.3.29.0.0-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+      "sha256": "dc7c1b13d12394d6491655d92324ee281154c9d9813779369cc707c2278b902b",
+      "url": "https://files.pythonhosted.org/packages/ce/de/89564766b92609b9f2400fe122c88d10665c975c3632e80ed6fa8a692fcf/scipy_openblas64-0.3.29.0.0-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.whl",
+      "verification": "Fetched into memory and checked by exact bytes/SHA; not installed or retained."
+    },
+    "libgfortran": {
+      "installed_sha256": "8c13f44b44e4dd0005632ea4173f5f5014d2829d50aa12b2054034297c07f233",
+      "limit": "Full bytes differ after wheel repair/renaming. Matching build ID and exact dependency recipe establish a specific runtime lineage, not its exact compiler source/version. Upstream recipe uses floating quay.io/pypa/manylinux2014_aarch64 image.",
+      "matching_gnu_build_id": "6f2fd2558e55f866933a2c84b460699ad2d01db0",
+      "upstream_member_bytes": 1540393,
+      "upstream_member_sha256": "038a5e3c53dfc3e3c00dd55c7f734cc8a0afa08f5557e07a0158c8e7695254f5",
+      "upstream_wheel_member": "scipy_openblas64/lib/libgfortran-daac5196.so.5.0.0"
+    },
+    "openblas_source_commit": "8795fc7985635de1ecf674b87e2008a15097ffab",
+    "pinned_build_dependency": "scipy-openblas64==0.3.29.0.0",
+    "recipe_files": [
+      "licenses/dependencies/upstream-build-recipes/numpy-2.2.6-pyproject.toml",
+      "licenses/dependencies/upstream-build-recipes/numpy-2.2.6-cibw_before_build.sh",
+      "licenses/dependencies/upstream-build-recipes/numpy-2.2.6-ci_requirements.txt"
+    ],
+    "source_commit": "2b686f659642080e2fc708719385de6e8be0955f",
+    "terms": "NumPy/OpenBLAS permissive grants are separate from the retained GPLv3 plus GCC Runtime Library Exception3.1 notice for libgfortran. Preserve the exception and its Eligible Compilation Process conditions; no compiler-source revision is inferred.",
+    "version": "2.2.6"
+  },
+  "qt": {
+    "configuration_id": "ubuntu-24.04-arm64",
+    "configure_arguments": "-nomake examples -release -force-debug-info -separate-debug-info -headersclean -qt-libjpeg -qt-libpng -qt-pcre -qt-harfbuzz -qt-doubleconversion -no-libudev -bundled-xcb-xinput -qpa offscreen;xcb",
+    "declared_supermodule_commit": "56657e036f579ae0b858ae8c9659a0f7b7a53407",
+    "dependency_declaration": "coin/dependencies.yaml in exact retained PySide source archive",
+    "limit": "The exact upstream ARM64 packaging configuration is recovered, but its module pins differ from some official6.10.1 release source archive tags. No wheel-specific execution receipt identifies the exact configuration/commit set used for the installed wheel. Do not silently substitute either commit set or call this bit-reproduced.",
+    "module_comparisons": [
+      {
+        "component": "qtbase",
+        "pyside_declared_supermodule_pin": "90b845d15ffb97693dba527385db83510ebd121a",
+        "release_archive_commit": "90b845d15ffb97693dba527385db83510ebd121a",
+        "same_commit": true
+      },
+      {
+        "component": "qtdeclarative",
+        "pyside_declared_supermodule_pin": "22fb5e739a2ea700448b22d34ade0d5c1927cb48",
+        "release_archive_commit": "08d8d40fbd98270e85ab18060d5da02766179b35",
+        "same_commit": false
+      },
+      {
+        "component": "qtimageformats",
+        "pyside_declared_supermodule_pin": "f24f9588d904294b77368f5dab7114934f9336ae",
+        "release_archive_commit": "f24f9588d904294b77368f5dab7114934f9336ae",
+        "same_commit": true
+      },
+      {
+        "component": "qtmultimedia",
+        "pyside_declared_supermodule_pin": "685218d33d81de62e11328faabd060c4e634ddf0",
+        "release_archive_commit": "685218d33d81de62e11328faabd060c4e634ddf0",
+        "same_commit": true
+      },
+      {
+        "component": "qtshadertools",
+        "pyside_declared_supermodule_pin": "86c4b079a05c2dbe5fdb6f46ad9df8ef297487a9",
+        "release_archive_commit": "86c4b079a05c2dbe5fdb6f46ad9df8ef297487a9",
+        "same_commit": true
+      },
+      {
+        "component": "qtsvg",
+        "pyside_declared_supermodule_pin": "4b1a183d3592f497bc3fd3a2c7130f228175b899",
+        "release_archive_commit": "4b1a183d3592f497bc3fd3a2c7130f228175b899",
+        "same_commit": true
+      },
+      {
+        "component": "qtwayland",
+        "pyside_declared_supermodule_pin": "8368f75344ad0376f7656b4c18c87b0ebce2f3e1",
+        "release_archive_commit": "8368f75344ad0376f7656b4c18c87b0ebce2f3e1",
+        "same_commit": true
+      }
+    ],
+    "observed_wheel_build": "Qt6.10.1 shared ARM64 release, GCC13.3.0; Python limited API3.12.3",
+    "official_config_url": "https://raw.githubusercontent.com/qt/qt5/56657e036f579ae0b858ae8c9659a0f7b7a53407/coin/platform_configs/cmake_platforms.yaml",
+    "pyside_source_commit": "42be1cc7d9973b7da44c048981001b823b329704",
+    "terms": "Original LGPL/GPL alternatives and all full LICENSES/*.txt texts are retained independently of reproducible-build proof."
+  },
+  "schema_version": 1,
+  "scope": "Upstream source/build material and native observations; binary reproducibility and wheel-specific execution attestations are not established."
+}

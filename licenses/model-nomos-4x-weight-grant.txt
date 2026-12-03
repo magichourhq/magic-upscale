@@ -1,0 +1,5 @@
+Source: https://github.com/Phhofm/models/releases/tag/4xNomosUni_span_multijpg
+Release tag commit: c664eb51194ec40fc9f4e258f0980681178e85c2
+Captured: 2026-12-02 UTC
+
+Name: 4xNomosUni_span_multijpg Author: Philip Hofmann Release Date: 09.12.2023 License: CC BY 4.0 Network: SPAN Scale: 4 Purpose: 4x fast universal upscaler Iterations: 57'000 epoch: 33 batch_size: 9 HR_size: 512 Dataset: nomosuni Number of train images: 2989 OTF Training: No Pretrained_Model_G: spanx4_ch48.pth Description: 4x fast universal upscaler pair trained with jpg degradation (down to 40) and multiscale (down_up, bicubic, bilinear, box, nearest, lanczos). Slow Pics examples (put otf_weak also in there for comparison): digital_art ani_bokeh face
