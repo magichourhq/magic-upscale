@@ -233,7 +233,6 @@ def test_host_receipt_checks_actual_temporary_root_after_validation_failure(tmp_
             "presentation_frames": [{"media_type": "video", "best_effort_timestamp": 0}],
         },
     }]}))
-    # The simulated child never launches these executables.
     monkeypatch.setattr(offline.shutil, "which", lambda tool, *, path: f"/usr/bin/{tool}")
     monkeypatch.setenv("HOME", "/home/receipt-control")
     results = tmp_path / "receipts"
