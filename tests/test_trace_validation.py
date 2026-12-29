@@ -5,6 +5,7 @@ they validate the verifier, not application/model clean-install completion.
 """
 from __future__ import annotations
 
+from hashlib import sha256
 import json
 import os
 from pathlib import Path
@@ -213,10 +214,27 @@ def test_actual_inside_install_shebang_helper_cannot_bypass_native_allowlist(tmp
 @pytest.mark.skipif(sys.platform != "linux", reason="Linux-only host harness")
 @pytest.mark.parametrize("leave_workspace", [False, True], ids=["failed-validation-cleaned", "cleanup-not-completed"])
 def test_host_receipt_checks_actual_temporary_root_after_validation_failure(tmp_path, monkeypatch, leave_workspace):
-    """Stub only the long child; create/copy/remove the actual host workspace."""
+    """Create, copy, and remove the host workspace with a simulated child."""
     archive = tmp_path / "control.tar"
     with tarfile.open(archive, "w"):
         pass
+    fixture_lock = tmp_path / "fixture-lock.json"
+    fixture_lock.write_text(json.dumps({"fixtures": [{
+        "path": archive.name,
+        "sha256": sha256(archive.read_bytes()).hexdigest(),
+        "metadata": {
+            "streams": [{
+                "codec_type": "video",
+                "width": 2,
+                "height": 2,
+                "time_base": "1/1",
+                "duration_ts": 1,
+            }],
+            "presentation_frames": [{"media_type": "video", "best_effort_timestamp": 0}],
+        },
+    }]}))
+    monkeypatch.setattr(offline.shutil, "which", lambda tool, *, path: f"/usr/bin/{tool}")
+    monkeypatch.setenv("HOME", "/home/receipt-control")
     results = tmp_path / "receipts"
     left = []
     if leave_workspace:
@@ -242,8 +260,11 @@ def test_host_receipt_checks_actual_temporary_root_after_validation_failure(tmp_
             self.returncode = 1
             return self.returncode
     monkeypatch.setattr(offline.subprocess, "Popen", FailedValidationChild)
-    monkeypatch.setattr(sys, "argv", ["offline_install_test.py", "--artifact", str(archive),
-                                     "--fixture", "cgi-face.mp4", "--results", str(results)])
+    monkeypatch.setattr(sys, "argv", [
+        "offline_install_test.py", "--artifact", str(archive),
+        "--fixtures", str(tmp_path), "--fixture-lock", str(fixture_lock),
+        "--fixture", archive.name, "--results", str(results),
+    ])
     try:
         assert offline.main() == 1
         receipt = json.loads(next(results.glob("*/host-receipt.json")).read_text())
